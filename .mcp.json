@@ -1,0 +1,82 @@
+{
+  "mcpServers": {
+    "google-search-console": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["open-gsc-mcp@1.4.0"],
+      "env": {
+        "GSC_ENABLE_WRITES": "0"
+      },
+      "tools": [
+        "list_sites",
+        "get_site",
+        "query_search_analytics",
+        "compare_periods",
+        "explain_change",
+        "inspect_url",
+        "batch_inspect_urls",
+        "audit_indexing",
+        "list_sitemaps",
+        "get_sitemap"
+      ]
+    },
+    "gsc": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "gsc-readonly-mcp", "gsc-mcp"],
+      "tools": ["list_sites", "query_search_analytics", "inspect_url"]
+    },
+    "analytics-mcp": {
+      "type": "stdio",
+      "command": "pipx",
+      "args": ["run", "analytics-mcp"],
+      "env": {
+        "ANALYTICS_MCP_ALLOW_WRITE": "false"
+      },
+      "tools": [
+        "get_account_summaries",
+        "get_property_details",
+        "list_property_annotations",
+        "list_key_events",
+        "run_report",
+        "run_funnel_report",
+        "run_conversions_report",
+        "get_custom_dimensions_and_metrics",
+        "run_realtime_report"
+      ]
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--isolated",
+        "--no-usage-statistics",
+        "--category-input=false"
+      ],
+      "env": {
+        "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS": "1"
+      },
+      "tools": [
+        "list_pages",
+        "new_page",
+        "close_page",
+        "navigate_page",
+        "wait_for",
+        "resize_page",
+        "performance_start_trace",
+        "performance_stop_trace",
+        "performance_analyze_insight",
+        "list_network_requests",
+        "get_network_request",
+        "lighthouse_audit",
+        "list_console_messages",
+        "get_console_message",
+        "take_screenshot",
+        "take_snapshot",
+        "get_css_styles"
+      ]
+    }
+  }
+}
