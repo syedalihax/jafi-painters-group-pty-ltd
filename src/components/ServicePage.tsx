@@ -10,6 +10,7 @@ import {
   type ProjectItem,
 } from '../data/businessInfo';
 import type {ServicePageData} from '../data/servicePages';
+import {SITE_URL} from '../lib/site';
 
 interface ServicePageProps {
   data: ServicePageData;
@@ -23,6 +24,19 @@ function getRelatedProjects(ids: string[]): ProjectItem[] {
 
 export default function ServicePage({data}: ServicePageProps) {
   const relatedProjects = getRelatedProjects(data.relatedProjectIds);
+  const serviceUrl = new URL(`/services/${data.slug}`, SITE_URL).href;
+  const serviceJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${serviceUrl}#service`,
+    name: data.h1,
+    description: data.description,
+    url: serviceUrl,
+    areaServed: 'Melbourne',
+    provider: {
+      '@id': `${SITE_URL.href}#organization`,
+    },
+  };
   const quoteScope =
     data.slug === 'commercial-painting'
       ? 'Commercial & Strata'
@@ -32,6 +46,12 @@ export default function ServicePage({data}: ServicePageProps) {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c'),
+        }}
+      />
       <Navbar />
 
       <main className="flex-1">

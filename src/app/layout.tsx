@@ -81,12 +81,13 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@graph': [
                 {
-                  '@type': 'Organization',
+                  '@type': 'HousePainter',
                   '@id': `${SITE_URL.href}#organization`,
                   name: BUSINESS_INFO.legalName,
                   url: SITE_URL.href,
                   email: BUSINESS_INFO.email,
-                  telephone: BUSINESS_INFO.phones[0].display,
+                  telephone: '+61400840986',
+                  areaServed: 'Melbourne',
                 },
                 {
                   '@type': 'WebSite',
