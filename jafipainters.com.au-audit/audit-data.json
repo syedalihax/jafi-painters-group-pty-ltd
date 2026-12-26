@@ -1,0 +1,494 @@
+{
+  "meta": {
+    "domain": "jafipainters.com.au",
+    "url": "https://www.jafipainters.com.au/",
+    "audit_date": "2026-12-26",
+    "pages_crawled": 6,
+    "html_pages": 6,
+    "sitemap_urls": 9,
+    "data_sources": [
+      "Markifact Google Search Console",
+      "Live HTTP fetch",
+      "Current repository source review"
+    ],
+    "unavailable": [
+      "CrUX/PageSpeed field data",
+      "GA4",
+      "Production build and TypeScript check because dependencies are not installed"
+    ]
+  },
+  "summary": {
+    "health_score": 52,
+    "business_type": "Local service business - painting contractor",
+    "top_findings": [
+      "The /services URL is unknown to Google even though it is submitted in the live sitemap.",
+      "The live website and current repository are not aligned: live sitemap/llms.txt include 3 service routes that the repository does not contain.",
+      "The site has no Melbourne-specific homepage/services targeting despite the current project data and project page using Melbourne locations.",
+      "The current repository has a broken Footer link: /services?tab=domestic does not match any service id/category.",
+      "Projects are explicitly marked illustrative sample content, so they cannot be used as proof of completed client work."
+    ],
+    "quick_wins": [
+      "Fix /services indexing and canonical/query-parameter handling.",
+      "Align the repository sitemap and llms.txt with the live 9-page sitemap.",
+      "Add Melbourne to homepage and services title, H1, intro, and service copy.",
+      "Replace /services?tab=domestic with /services?tab=domestic-residential.",
+      "Create dedicated interior, exterior, commercial, epoxy, and renovation service pages."
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 52,
+      "weight": 24.4,
+      "what_works": [
+        "robots.txt allows crawling and points to the sitemap.",
+        "Homepage, about, projects, contact, FAQs, and dedicated service routes return HTTP 200.",
+        "Canonical tags are present on the checked live pages.",
+        "The live sitemap is valid XML and contains 9 URLs."
+      ],
+      "findings": [
+        {
+          "title": "The core /services URL is unknown to Google",
+          "severity": "Critical",
+          "description": "GSC URL Inspection reports /services as 'URL is unknown to Google'. The live sitemap submits /services, but GSC reports 0 indexed URLs for the sitemap contents.",
+          "recommendation": "Confirm the live /services response, canonical, sitemap entry, internal links, and server routing. Re-submit or validate the sitemap, then request indexing from Search Console only after the URL is confirmed healthy.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run URL Inspection for /services and confirm Coverage = Submitted and indexed."
+        },
+        {
+          "title": "Live and repository routing/content are out of sync",
+          "severity": "High",
+          "description": "The live sitemap and llms.txt include /services/epoxy-flooring, /services/epoxy-flake-flooring, and /services/renovation-painting. The current repository has no matching route files and its sitemap/llms.txt list only 6 pages.",
+          "recommendation": "Use the live production source of truth or backport these 3 routes to the repository, then align sitemap, llms.txt, internal links, metadata, and schema.",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Compare repository routes, live sitemap URLs, GSC indexed URLs, and live HTTP status."
+        },
+        {
+          "title": "Query-parameter service links create inconsistent canonicalization",
+          "severity": "High",
+          "description": "GSC reports /services?tab=interior as an alternate page with Google-selected canonical /services?tab=exterior, while /services?tab=interior-painting is unknown. /services?tab=domestic is unknown; /services?tab=domestic-residential is indexed.",
+          "recommendation": "Do not use query parameters as primary service landing pages. Use canonical dedicated routes and update Footer/Home links to valid route URLs.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Inspect each service URL and confirm one canonical URL per service intent."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 58,
+      "weight": 25.6,
+      "what_works": [
+        "The site explains preparation, coatings, and quote process.",
+        "The projects page clearly labels illustrative sample content.",
+        "The live llms.txt explains the sample portfolio limitation."
+      ],
+      "findings": [
+        {
+          "title": "No local Melbourne service-area targeting",
+          "severity": "High",
+          "description": "Homepage copy says 'across Australia'; services copy does not name Melbourne. Current project data contains Melbourne suburbs, but the homepage/services do not use this location intent.",
+          "recommendation": "Add verified Melbourne service-area language to the homepage and services page, and create location/service combinations only when the business actually serves those areas.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm Melbourne appears in title, H1/intro, body copy, and visible NAP/service-area section."
+        },
+        {
+          "title": "Illustrative projects are not customer proof",
+          "severity": "High",
+          "description": "The repository explicitly states that project locations, durations, specifications, and AI-generated images are examples, not verified client work.",
+          "recommendation": "Publish only verified client projects with consent, real location, date, scope, and photos. Until then, avoid presenting sample projects as completed jobs in conversion copy or schema.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Review every project claim against consented client evidence."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 55,
+      "weight": 22.2,
+      "what_works": [
+        "Titles, descriptions, canonicals, and H1s exist on checked live pages.",
+        "Homepage title and description match the core painting offer.",
+        "Current repository metadata uses Australian English and canonical URLs."
+      ],
+      "findings": [
+        {
+          "title": "Homepage title and H1 miss high-intent local terms",
+          "severity": "High",
+          "description": "Live homepage title is 'Residential & Commercial Painting | Jafi Painters Group' and H1 is 'Craft-Focused House & Commercial Painters.' Neither contains Melbourne or a suburb/service-area phrase.",
+          "recommendation": "Use a location-qualified title such as 'Painters in Melbourne | House & Commercial Painting | Jafi Painters'. Keep the H1 customer-focused and add Melbourne in the supporting intro.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Check live title, H1, and first 160 characters of homepage copy for Melbourne intent."
+        },
+        {
+          "title": "Core service intents have no dedicated landing pages",
+          "severity": "High",
+          "description": "Interior, exterior, and commercial services are tabs within /services. GSC query data has no click for the main informational queries, and dedicated pages would provide stronger relevance and indexation.",
+          "recommendation": "Create dedicated /services/interior-painting, /services/exterior-painting, /services/commercial-painting, plus verified epoxy/renovation routes.",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Each route must have unique title, H1, description, canonical, and service-specific copy."
+        },
+        {
+          "title": "Broken Footer domestic link",
+          "severity": "Medium",
+          "description": "The current repository Footer points to /services?tab=domestic, but the services page accepts only a matching service id or category. 'domestic' is neither, so the page falls back to the default service.",
+          "recommendation": "Change the Footer link to /services?tab=domestic-residential or, better, a dedicated /services/domestic-residential route.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Click the Footer Domestic & Residential link and confirm the domestic/residential tab opens."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 45,
+      "weight": 11.1,
+      "what_works": [
+        "Homepage JSON-LD contains Organization and WebSite entities.",
+        "Organization entity uses the legal name, URL, email, and phone."
+      ],
+      "findings": [
+        {
+          "title": "No LocalBusiness or Service schema",
+          "severity": "High",
+          "description": "The homepage JSON-LD is Organization + WebSite only. It does not identify a local service area, address, areaServed, or service offerings.",
+          "recommendation": "Add verified LocalBusiness/ProfessionalService and Service schema only with confirmed business facts. Do not invent address, ratings, reviews, or service-area claims.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Validate JSON-LD and confirm every added fact is verified."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 35,
+      "weight": 11.1,
+      "what_works": [
+        "robots.txt allows all crawlers.",
+        "Live llms.txt exists and names the public pages.",
+        "llms.txt correctly labels the projects as illustrative sample content."
+      ],
+      "findings": [
+        {
+          "title": "AI discovery is incomplete",
+          "severity": "Medium",
+          "description": "Live llms.txt is present, but /ai-catalog.json and /.well-known/ai-catalog.json return 404. Current repository llms.txt omits the three live service routes.",
+          "recommendation": "Align llms.txt with the live sitemap and add only verified discovery files if the deployment stack supports them.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch llms.txt and discovery files; confirm every listed URL is live and canonical."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 65,
+      "weight": 5.6,
+      "what_works": [
+        "Live homepage and page images use descriptive alt attributes in the current source.",
+        "The projects page labels its images as illustrative samples."
+      ],
+      "findings": [
+        {
+          "title": "Sample portfolio images cannot support local proof",
+          "severity": "Medium",
+          "description": "The repository marks project locations, durations, specifications, and AI-generated images as illustrative examples, not verified client work.",
+          "recommendation": "Replace sample project media with consented real project photos and include real location, date, scope, and before/after captions.",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Every published project must have source/consent and verified project details."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "Google Search Console",
+    "note": "GSC query rows are measured. Search volume and difficulty are not available from GSC.",
+    "items": [
+      {
+        "keyword": "interior painting before and after",
+        "cluster": "Interior Painting",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": 48.87,
+        "current_ranking": "Observed position 48.87 in GSC",
+        "serp_features": [],
+        "recommended_action": "Create a dedicated interior painting page with before/after proof and local service-area copy.",
+        "target_url": "https://www.jafipainters.com.au/services/interior-painting"
+      },
+      {
+        "keyword": "house painting before and after",
+        "cluster": "House Painting",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": 42.8,
+        "current_ranking": "Observed position 42.8 in GSC",
+        "serp_features": [],
+        "recommended_action": "Create a dedicated house painting page and verified case studies.",
+        "target_url": "https://www.jafipainters.com.au/services/house-painting"
+      },
+      {
+        "keyword": "exterior house painting before and after",
+        "cluster": "Exterior Painting",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": 42.53,
+        "current_ranking": "Observed position 42.53 in GSC",
+        "serp_features": [],
+        "recommended_action": "Create a dedicated exterior painting page with weatherboard/render proof.",
+        "target_url": "https://www.jafipainters.com.au/services/exterior-painting"
+      },
+      {
+        "keyword": "commercial painters bondi junction",
+        "cluster": "Commercial Painting",
+        "intent": "Transactional",
+        "est_difficulty": "High",
+        "opportunity": "Low",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": 80,
+        "current_ranking": "Observed position 80 in GSC",
+        "serp_features": [],
+        "recommended_action": "Only target if Melbourne service-area claims are verified; the current GSC query is not Melbourne.",
+        "target_url": "https://www.jafipainters.com.au/services/commercial-painting"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback from site content",
+    "items": []
+  },
+  "competitor_comparison": {
+    "selection_method": "Not performed because a paid SERP/competitor tool was not available in this pass.",
+    "competitors": [],
+    "dimensions": []
+  },
+  "content_gaps": [
+    {
+      "topic": "Melbourne painters",
+      "gap_type": "Missing page",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "The site currently lacks location-qualified homepage/services intent while GSC shows local and commercial query activity.",
+      "recommended_format": "Location-qualified service landing page",
+      "priority": "Critical",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Dedicated interior/exterior/commercial painting pages",
+      "gap_type": "Missing page",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "Core commercial intents are trapped inside a tabbed /services page.",
+      "recommended_format": "Dedicated service page",
+      "priority": "High",
+      "effort": "High"
+    },
+    {
+      "topic": "Verified project case studies",
+      "gap_type": "Missing proof",
+      "funnel_stage": "MOFU",
+      "why_it_matters": "The current projects are explicitly illustrative, so they do not provide customer proof.",
+      "recommended_format": "Consent-based case study",
+      "priority": "High",
+      "effort": "High"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Robots allows crawlers and llms.txt exists, but repository/live discovery files are out of sync and ai-catalog files are absent.",
+    "score": 35,
+    "citability_score": 35,
+    "agentic_fraction": "Not measured",
+    "llms_txt": "Present",
+    "crawlers": {
+      "robots": "Allow /",
+      "llms": "Present",
+      "ai_catalog": "Missing"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-26",
+    "recheck_date": "2027-01-25",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Directional point-in-time check; no live assistant scraper was available.",
+    "queries": []
+  },
+  "offsite_entity": {
+    "canonical_name": "Jafi Painters Group PTY LTD",
+    "alternate_names": ["Jafi Painters Group", "Jafi Painters"],
+    "profiles": [],
+    "fact_contradictions": [
+      "Current repository sitemap/llms.txt omit 3 service routes present on the live site.",
+      "Current repository project data labels projects as illustrative, while local SEO conversion copy may imply completed work."
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "Exact Melbourne service area and suburbs require confirmation.",
+      "Verified client project details and consent require confirmation.",
+      "Google Business Profile status and reviews require confirmation."
+    ],
+    "files": []
+  },
+  "supplementary": {
+    "backlinks": {},
+    "sxo": {},
+    "visual_mobile": {}
+  },
+  "limitations": [
+    "No CrUX/PageSpeed field data was available in this pass.",
+    "No GA4 data was available.",
+    "No paid SERP/keyword-volume tool was available.",
+    "The current repository could not be built or type-checked because dependencies are not installed.",
+    "The live site and current repository are not aligned; live HTTP evidence was used for the live-site findings."
+  ],
+  "recheck": {
+    "target_date": "2027-01-25",
+    "checks": [
+      "Re-run GSC URL Inspection for /services.",
+      "Confirm sitemap submitted and indexed counts.",
+      "Confirm dedicated service routes are indexed.",
+      "Compare GSC clicks, impressions, CTR, and average position with the 2026-09-25 to 2026-12-23 baseline."
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Days 1-7",
+        "items": [
+          "Fix /services indexing and canonical/query handling.",
+          "Change Footer domestic link to domestic-residential or a dedicated route.",
+          "Align repository sitemap and llms.txt with the live 9-page sitemap."
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Add verified Melbourne service-area copy and location-qualified metadata.",
+          "Create dedicated interior, exterior, commercial, epoxy, and renovation routes.",
+          "Add verified LocalBusiness/ProfessionalService and Service schema."
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Replace illustrative projects with consented real case studies.",
+          "Create Google Business Profile and collect genuine customer reviews if the business is eligible.",
+          "Build local citations and high-quality local backlinks."
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Monitor GSC clicks, impressions, queries, pages, coverage, and sitemap status.",
+          "Recheck after 30 days and compare against the current baseline."
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  },
+  "psi": {},
+  "crux": {},
+  "crux_history": {},
+  "gsc": {
+    "property": "sc-domain:jafipainters.com.au",
+    "date_range": "2026-09-25 to 2026-12-23",
+    "totals": {
+      "clicks": 3,
+      "impressions": 177,
+      "ctr": 0.016949,
+      "position": 40.99
+    },
+    "queries": [
+      {"query": "interior painting before and after", "clicks": 0, "impressions": 54, "position": 48.87},
+      {"query": "house painting before and after", "clicks": 0, "impressions": 51, "position": 42.8},
+      {"query": "exterior house painting before and after", "clicks": 0, "impressions": 49, "position": 42.53},
+      {"query": "commercial painters bondi junction", "clicks": 0, "impressions": 1, "position": 80},
+      {"query": "commercial painting moffat beach", "clicks": 0, "impressions": 1, "position": 70},
+      {"query": "epoxy flake floors", "clicks": 0, "impressions": 1, "position": 42}
+    ],
+    "pages": [
+      {"page": "https://www.jafipainters.com.au/projects", "clicks": 1, "impressions": 162, "position": 42.91},
+      {"page": "https://www.jafipainters.com.au/", "clicks": 2, "impressions": 13, "position": 1.62},
+      {"page": "https://www.jafipainters.com.au/about", "clicks": 0, "impressions": 12, "position": 4.67},
+      {"page": "https://www.jafipainters.com.au/contact", "clicks": 0, "impressions": 12, "position": 11.67},
+      {"page": "https://www.jafipainters.com.au/faqs", "clicks": 0, "impressions": 6, "position": 8.33},
+      {"page": "https://www.jafipainters.com.au/services?tab=commercial", "clicks": 0, "impressions": 5, "position": 34.6},
+      {"page": "https://www.jafipainters.com.au/services/renovation-painting", "clicks": 0, "impressions": 4, "position": 8.25},
+      {"page": "https://www.jafipainters.com.au/services?tab=exterior", "clicks": 0, "impressions": 3, "position": 7.33},
+      {"page": "https://www.jafipainters.com.au/services/epoxy-flake-flooring", "clicks": 0, "impressions": 2, "position": 25.5},
+      {"page": "https://www.jafipainters.com.au/services/epoxy-flooring", "clicks": 0, "impressions": 1, "position": 10}
+    ],
+    "countries": [
+      {"country": "aus", "clicks": 2, "impressions": 166, "position": 42.93},
+      {"country": "pak", "clicks": 1, "impressions": 8, "position": 1.5},
+      {"country": "ind", "clicks": 0, "impressions": 2, "position": 53},
+      {"country": "bra", "clicks": 0, "impressions": 1, "position": 10}
+    ]
+  },
+  "inspection": {
+    "services": {
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google"
+    },
+    "epoxy_flooring": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed"
+    },
+    "epoxy_flake_flooring": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed"
+    },
+    "renovation_painting": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed"
+    },
+    "tab_interior": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Alternate page with proper canonical tag",
+      "googleCanonical": "https://www.jafipainters.com.au/services?tab=exterior"
+    },
+    "tab_interior_painting": {
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google"
+    },
+    "tab_domestic": {
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google"
+    },
+    "tab_domestic_residential": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed"
+    },
+    "tab_exterior": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed"
+    },
+    "tab_commercial": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed"
+    }
+  }
+}
