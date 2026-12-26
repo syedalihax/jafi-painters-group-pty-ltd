@@ -12,6 +12,11 @@ import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
 import WhatsAppIcon from '../../components/WhatsAppIcon';
 import {BUSINESS_INFO} from '../../data/businessInfo';
+import {
+  trackGenerateLead,
+  trackPhoneClick,
+  trackWhatsAppClick,
+} from '../../lib/analytics';
 
 interface FormErrors {
   name?: string;
@@ -83,6 +88,7 @@ function ContactPageContent() {
 
     setErrors({});
     setSubmitted(true);
+    trackGenerateLead();
   };
 
   const buildMailtoHref = () => {
@@ -162,6 +168,7 @@ function ContactPageContent() {
                   <p className="text-xs text-[#8E9BB0]">Direct Phone Call</p>
                   <a
                     href={phone.href}
+                    onClick={() => trackPhoneClick('contact_directory')}
                     className="mt-1 inline-flex items-center gap-2 font-mono text-base font-medium tabular-nums text-white hover:text-[#E69F00] transition-colors"
                   >
                     <Phone className="w-4 h-4 text-[#E69F00] shrink-0" />
@@ -176,6 +183,7 @@ function ContactPageContent() {
                   href={BUSINESS_INFO.whatsapp.href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick('contact_directory')}
                   className="mt-1 inline-flex items-center gap-2 font-mono text-base font-medium tabular-nums text-white hover:text-[#E69F00] transition-colors"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-[#25D366] shrink-0" />
@@ -229,6 +237,7 @@ function ContactPageContent() {
                       or call{' '}
                       <a
                         href={BUSINESS_INFO.phones[0].href}
+                        onClick={() => trackPhoneClick('quote_summary')}
                         className="font-mono font-medium underline underline-offset-4"
                       >
                         {BUSINESS_INFO.phones[0].display}
@@ -265,6 +274,7 @@ function ContactPageContent() {
                     href={buildWhatsappHref()}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackWhatsAppClick('quote_summary')}
                     className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold bg-[#E69F00] text-[#141820] rounded-lg hover:bg-[#CF8F00] transition-colors whitespace-nowrap"
                   >
                     <WhatsAppIcon className="w-4 h-4" />

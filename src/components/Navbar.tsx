@@ -5,6 +5,7 @@ import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 import {Menu, X} from 'lucide-react';
 import {BUSINESS_INFO} from '../data/businessInfo';
+import {trackWhatsAppClick} from '../lib/analytics';
 import WhatsAppIcon from './WhatsAppIcon';
 
 const NAV_LINKS = [
@@ -57,6 +58,7 @@ export default function Navbar() {
             href={BUSINESS_INFO.whatsapp.href}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackWhatsAppClick('navbar_desktop')}
             className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold bg-[#25D366] hover:bg-[#1FB858] text-[#0D1016] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0"
           >
             <WhatsAppIcon className="w-4 h-4 shrink-0" />
@@ -111,7 +113,10 @@ export default function Navbar() {
               href={BUSINESS_INFO.whatsapp.href}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => setMobileOpen(false)}
+              onClick={() => {
+                trackWhatsAppClick('navbar_mobile');
+                setMobileOpen(false);
+              }}
               className="mt-2 w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold bg-[#25D366] hover:bg-[#1FB858] text-[#0D1016] rounded-lg transition-colors duration-150"
             >
               <WhatsAppIcon className="w-4 h-4 shrink-0" />

@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import {GoogleAnalytics} from '@next/third-parties/google';
 import {DM_Sans, JetBrains_Mono, Outfit} from 'next/font/google';
 import './globals.css';
 import {BUSINESS_INFO} from '../data/businessInfo';
@@ -104,6 +105,7 @@ export default function RootLayout({
         />
         {children}
       </body>
+      <GoogleAnalytics gaId="G-JZ1N75J03R" />
     </html>
   );
 }

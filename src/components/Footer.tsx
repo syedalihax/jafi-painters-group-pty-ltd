@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import {BUSINESS_INFO} from '../data/businessInfo';
+import {trackPhoneClick, trackWhatsAppClick} from '../lib/analytics';
 
 export default function Footer() {
   return (
@@ -107,6 +108,7 @@ export default function Footer() {
                 <li key={phone.display}>
                   <a
                     href={phone.href}
+                    onClick={() => trackPhoneClick('footer')}
                     className="font-mono tabular-nums hover:text-white hover:underline underline-offset-4"
                   >
                     {phone.display}
@@ -118,6 +120,7 @@ export default function Footer() {
                   href={BUSINESS_INFO.whatsapp.href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick('footer')}
                   className="text-[#E69F00] hover:text-white hover:underline underline-offset-4"
                 >
                   WhatsApp Business
