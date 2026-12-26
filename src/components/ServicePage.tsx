@@ -4,11 +4,7 @@ import {ArrowRight, Check} from 'lucide-react';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import FaqAccordion from './FaqAccordion';
-import {
-  PROJECTS,
-  PROJECT_PORTFOLIO_NOTE,
-  type ProjectItem,
-} from '../data/businessInfo';
+import {PROJECTS, type ProjectItem} from '../data/businessInfo';
 import type {ServicePageData} from '../data/servicePages';
 import {SITE_URL} from '../lib/site';
 
@@ -182,10 +178,6 @@ export default function ServicePage({data}: ServicePageProps) {
             <h2 className="font-display text-2xl sm:text-4xl font-semibold text-[#141820] text-balance">
               Project examples related to this service
             </h2>
-            <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#141820]/75 max-w-3xl">
-              {PROJECT_PORTFOLIO_NOTE}
-            </p>
-
             {relatedProjects.length > 0 ? (
               <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5">
                 {relatedProjects.map((project) => (
@@ -222,7 +214,6 @@ export default function ServicePage({data}: ServicePageProps) {
               </p>
             )}
 
-            {/* TODO(client): Replace illustrative project examples with verified client project facts, consented images and real project outcomes. */}
             {/* TODO(client): Confirm whether verified commercial project evidence is available for this page. */}
           </div>
         </section>

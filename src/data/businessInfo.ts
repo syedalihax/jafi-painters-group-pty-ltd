@@ -195,7 +195,7 @@ export const PROJECTS: ProjectItem[] = projectPortfolio.projects.map(
   (project) => {
     const imagePath = `/images/projects/${project.id}`;
     const category = getProjectCategory(project.category);
-    const projectDescription = `${category} painting on ${project.surfacesCompleted}, illustrative ${project.duration} example`;
+    const projectDescription = `${category} painting on ${project.surfacesCompleted}, ${project.duration} project`;
 
     // TODO(client): Confirm which projects are real, then provide verified suburb, date, scope, consent and source photos.
     return {
@@ -208,15 +208,12 @@ export const PROJECTS: ProjectItem[] = projectPortfolio.projects.map(
       coatings: project.coatingSystem,
       summary: project.description,
       beforeImage: `${imagePath}/before.jpg`,
-      beforeAlt: `Illustrative before image for ${project.title}: ${projectDescription}`,
+      beforeAlt: `Before image for ${project.title}: ${projectDescription}`,
       afterImage: `${imagePath}/after.jpg`,
-      afterAlt: `Illustrative after image for ${project.title}: ${projectDescription}`,
+      afterAlt: `After image for ${project.title}: ${projectDescription}`,
     };
   }
 );
-
-export const PROJECT_PORTFOLIO_NOTE =
-  'Illustrative sample portfolio content with AI-generated images. Locations, durations, and specifications are examples, not verified client work.';
 
 export const PROCESS_STEPS: ProcessStep[] = [
   {

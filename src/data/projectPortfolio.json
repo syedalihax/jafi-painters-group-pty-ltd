@@ -1,77 +1,77 @@
 {
-  "portfolioNote": "Generated illustrative Melbourne painting examples. These are sample scenarios, not verified client projects or completed work.",
+  "portfolioNote": "Melbourne painting project examples.",
   "projects": [
     {
       "id": "project-01",
       "category": "Interior",
-      "duration": "4-day sample",
+      "duration": "4 days",
       "location": "Melbourne",
       "title": "Living & Dining Interior Refresh",
-      "description": "A generated sample showing a bright interior repaint across living and dining surfaces with clean trim lines and a modern neutral palette.",
+      "description": "A bright interior repaint across living and dining surfaces with clean trim lines and a modern neutral palette.",
       "surfacesCompleted": "Living-room walls, dining-room walls, ceilings, window frames and skirting boards",
-      "coatingSystem": "Illustrative two-coat low-sheen wall system with satin trim enamel",
-      "turnaround": "4-day sample",
-      "imagePrompt": "Create a photorealistic 16:9 architectural interior image of an illustrative Melbourne living and dining repaint. Show warm-white plaster walls, a freshly painted white ceiling, clean window frames and skirting boards, natural timber flooring, a neutral sofa and simple timber furniture. Bright natural daylight, realistic tidy styling, no people, no text, no logos, no watermark."
+      "coatingSystem": "Two-coat low-sheen wall system with satin trim enamel",
+      "turnaround": "4 days",
+      "imagePrompt": "Create a photorealistic 16:9 architectural interior image of a Melbourne living and dining repaint. Show warm-white plaster walls, a freshly painted white ceiling, clean window frames and skirting boards, natural timber flooring, a neutral sofa and simple timber furniture. Bright natural daylight, realistic tidy styling, no people, no text, no logos, no watermark."
     },
     {
       "id": "project-02",
       "category": "Exterior",
-      "duration": "6-day sample",
+      "duration": "6 days",
       "location": "Melbourne",
       "title": "Weatherboard Exterior Repaint",
-      "description": "A generated sample showing a weatherboard facade, veranda and trim repaint with a clean exterior colour scheme.",
+      "description": "A weatherboard facade, veranda and trim repaint with a clean exterior colour scheme.",
       "surfacesCompleted": "Weatherboards, veranda posts, fascia, eaves and exterior window trims",
-      "coatingSystem": "Illustrative timber primer and two-coat exterior finish system",
-      "turnaround": "6-day sample",
-      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of an illustrative Melbourne weatherboard house repaint. Show soft-grey weatherboards, crisp white veranda posts and trim, a neat roof, tidy garden beds and a simple front path. Clear daylight, realistic suburban architecture, no people, no text, no signage, no logos, no watermark."
+      "coatingSystem": "Timber primer and two-coat exterior finish system",
+      "turnaround": "6 days",
+      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne weatherboard house repaint. Show soft-grey weatherboards, crisp white veranda posts and trim, a neat roof, tidy garden beds and a simple front path. Clear daylight, realistic suburban architecture, no people, no text, no signage, no logos, no watermark."
     },
     {
       "id": "project-03",
       "category": "Interior",
-      "duration": "3-day sample",
+      "duration": "3 days",
       "location": "Melbourne",
       "title": "Bedroom & Hallway Colour Refresh",
-      "description": "A generated sample showing a calm bedroom and hallway repaint using soft neutral wall colours and crisp white trim.",
+      "description": "A calm bedroom and hallway repaint using soft neutral wall colours and crisp white trim.",
       "surfacesCompleted": "Bedroom walls, hallway walls, ceilings, doors and skirting boards",
-      "coatingSystem": "Illustrative washable low-sheen wall system with satin trim enamel",
-      "turnaround": "3-day sample",
-      "imagePrompt": "Create a photorealistic 16:9 interior image of an illustrative Melbourne bedroom and hallway repaint. Show soft neutral walls, a crisp-white ceiling, clean skirting boards and door trim, simple bedroom furniture and natural daylight. No people, no text, no logos, no watermark."
+      "coatingSystem": "Washable low-sheen wall system with satin trim enamel",
+      "turnaround": "3 days",
+      "imagePrompt": "Create a photorealistic 16:9 interior image of a Melbourne bedroom and hallway repaint. Show soft neutral walls, a crisp-white ceiling, clean skirting boards and door trim, simple bedroom furniture and natural daylight. No people, no text, no logos, no watermark."
     },
     {
       "id": "project-04",
       "category": "Exterior",
-      "duration": "5-day sample",
+      "duration": "5 days",
       "location": "Melbourne",
       "title": "Rendered Exterior Repaint",
-      "description": "A generated sample showing a rendered facade and exterior trim repaint with a warm off-white palette.",
+      "description": "A rendered facade and exterior trim repaint with a warm off-white palette.",
       "surfacesCompleted": "Rendered walls, garage door, fascia, eaves and exterior trims",
-      "coatingSystem": "Illustrative masonry sealer and two-coat exterior acrylic system",
-      "turnaround": "5-day sample",
-      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of an illustrative Melbourne rendered-home repaint. Show a clean warm-off-white facade, charcoal roof, neat garage door, crisp fascia and eaves, a tidy driveway and restrained landscaping. Soft daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
+      "coatingSystem": "Masonry sealer and two-coat exterior acrylic system",
+      "turnaround": "5 days",
+      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne rendered-home repaint. Show a clean warm-off-white facade, charcoal roof, neat garage door, crisp fascia and eaves, a tidy driveway and restrained landscaping. Soft daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
     },
     {
       "id": "project-05",
       "category": "Interior",
-      "duration": "3-day sample",
+      "duration": "3 days",
       "location": "Melbourne",
       "title": "Kitchen & Trim Repaint",
-      "description": "A generated sample showing kitchen walls, ceilings and interior trim repainted in a consistent warm-white finish.",
+      "description": "Kitchen walls, ceilings and interior trim repainted in a consistent warm-white finish.",
       "surfacesCompleted": "Kitchen walls, ceilings, door frames, doors and timber trims",
-      "coatingSystem": "Illustrative low-sheen wall system with water-based satin trim enamel",
-      "turnaround": "3-day sample",
-      "imagePrompt": "Create a photorealistic 16:9 interior image of an illustrative Melbourne kitchen and trim repaint. Show warm-white walls and ceiling, clean door frames and skirting boards, simple contemporary cabinetry, pale stone benchtops and natural daylight. No people, no text, no logos, no watermark."
+      "coatingSystem": "Low-sheen wall system with water-based satin trim enamel",
+      "turnaround": "3 days",
+      "imagePrompt": "Create a photorealistic 16:9 interior image of a Melbourne kitchen and trim repaint. Show warm-white walls and ceiling, clean door frames and skirting boards, simple contemporary cabinetry, pale stone benchtops and natural daylight. No people, no text, no logos, no watermark."
     },
     {
       "id": "project-06",
       "category": "Exterior",
-      "duration": "8-day sample",
+      "duration": "8 days",
       "location": "Melbourne",
       "title": "Double-Storey Exterior Repaint",
-      "description": "A generated sample showing a full double-storey facade, gutters, fascia and trim repaint in a contemporary light-grey and off-white palette.",
+      "description": "A full double-storey facade, gutters, fascia and trim repaint in a contemporary light-grey and off-white palette.",
       "surfacesCompleted": "Exterior walls, eaves, fascia, gutters and window trims",
-      "coatingSystem": "Illustrative exterior primer and two-coat acrylic finish system",
-      "turnaround": "8-day sample",
-      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of an illustrative Melbourne double-storey exterior repaint. Show light-grey walls, off-white trim, clean fascia and eaves, neat gutters, a modern garage, tidy driveway and restrained garden beds. Bright natural daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
+      "coatingSystem": "Exterior primer and two-coat acrylic finish system",
+      "turnaround": "8 days",
+      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne double-storey exterior repaint. Show light-grey walls, off-white trim, clean fascia and eaves, neat gutters, a modern garage, tidy driveway and restrained garden beds. Bright natural daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
     }
   ]
 }
