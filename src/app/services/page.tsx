@@ -5,8 +5,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import {useSearchParams} from 'next/navigation';
 import {ArrowRight, Check} from 'lucide-react';
-import Navbar from '../../components/Navbar';
-import Footer from '../../components/Footer';
 import {
   ARCHITECTURAL_SWATCHES,
   ArchitecturalSwatch,
@@ -22,6 +20,9 @@ function getDedicatedServiceHref(serviceId: string): string | null {
   }
   if (serviceId === 'commercial-strata') {
     return '/services/commercial-painting';
+  }
+  if (serviceId === 'domestic-residential') {
+    return '/residential-painting-melbourne';
   }
   return null;
 }
@@ -59,23 +60,7 @@ function ServicesPageContent() {
   const dedicatedServiceHref = getDedicatedServiceHref(activeService.id);
 
   return (
-    <main className="flex-1">
-      <section className="bg-[#1B3B6F] text-white py-12 lg:py-16 border-b border-white/10">
-        <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5">
-          <p className="text-xs font-semibold text-[#E69F00] mb-2">
-            Services · Interior &amp; Exterior
-          </p>
-          <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-white text-balance max-w-2xl">
-            Painting &amp; Flooring Services in Melbourne
-          </h1>
-          <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl leading-relaxed">
-            Explore painting and flooring services for Melbourne homes,
-            commercial spaces, strata properties and renovation projects before
-            booking your free on-site quote.
-          </p>
-        </div>
-      </section>
-
+    <>
       <section className="bg-[#F4F5F7] text-[#141820] py-14 lg:py-20">
         <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5">
           <div
@@ -292,18 +277,14 @@ function ServicesPageContent() {
           </div>
         </div>
       </section>
-    </main>
+    </>
   );
 }
 
 export default function ServicesPage() {
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <Suspense fallback={<div className="flex-1 bg-[#F4F5F7]" />}>
-        <ServicesPageContent />
-      </Suspense>
-      <Footer />
-    </div>
+    <Suspense fallback={<div className="flex-1 bg-[#F4F5F7]" />}>
+      <ServicesPageContent />
+    </Suspense>
   );
 }

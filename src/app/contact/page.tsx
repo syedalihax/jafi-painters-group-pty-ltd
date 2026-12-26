@@ -8,8 +8,6 @@ import {
   Mail,
   Phone,
 } from 'lucide-react';
-import Navbar from '../../components/Navbar';
-import Footer from '../../components/Footer';
 import WhatsAppIcon from '../../components/WhatsAppIcon';
 import {BUSINESS_INFO} from '../../data/businessInfo';
 import {
@@ -41,32 +39,37 @@ function ContactPageContent() {
   const [name, setName] = useState('');
   const [contact, setContact] = useState('');
   const [suburb, setSuburb] = useState('');
-  const [sector, setSector] = useState<'Domestic' | 'Commercial'>('Domestic');
-  const [scope, setScope] = useState<
-    'Interior' | 'Exterior' | 'Interior & Exterior'
-  >('Interior & Exterior');
   const [notes, setNotes] = useState('');
   const [errors, setErrors] = useState<FormErrors>({});
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
+    const context = [];
     if (
       initialScope === 'Interior' ||
       initialScope === 'Exterior' ||
       initialScope === 'Interior & Exterior'
     ) {
-      setScope(initialScope);
+      context.push(`Painting scope: ${initialScope}`);
     }
     if (initialSector === 'Domestic' || initialSector === 'Commercial') {
-      setSector(initialSector);
+      context.push(`Property type: ${initialSector}`);
     }
-    if (initialNote) {
-      setNotes((prev) => {
-        if (!prev.trim()) return initialNote;
-        if (prev.includes(initialNote)) return prev;
-        return `${initialNote}\n${prev}`;
+
+    const additions = [initialNote, context.join('\n')].filter(
+      (value): value is string => Boolean(value)
+    );
+    if (additions.length === 0) return;
+
+    setNotes((prev) => {
+      let next = prev;
+      additions.forEach((addition) => {
+        if (!next.includes(addition)) {
+          next = next ? `${addition}\n${next}` : addition;
+        }
       });
-    }
+      return next;
+    });
   }, [initialScope, initialSector, initialNote]);
 
   const handleSubmit = (e: FormEvent) => {
@@ -93,15 +96,13 @@ function ContactPageContent() {
 
   const buildMailtoHref = () => {
     const subject = encodeURIComponent(
-      `Free Quote Request — ${sector} ${scope} (${name.trim()})`
+      `Free Quote Request — ${name.trim()}`
     );
     const body = encodeURIComponent(
       [
         `Name: ${name.trim()}`,
         `Contact: ${contact.trim()}`,
         `Suburb / Location: ${suburb.trim() || 'Not specified'}`,
-        `Property Type: ${sector}`,
-        `Scope: ${scope}`,
         '',
         'Project Details:',
         notes.trim() || 'No additional notes provided.',
@@ -117,8 +118,6 @@ function ContactPageContent() {
         `Name: ${name.trim()}`,
         `Contact: ${contact.trim()}`,
         `Suburb: ${suburb.trim() || 'Not specified'}`,
-        `Property Type: ${sector}`,
-        `Scope: ${scope}`,
         notes.trim() ? `Notes: ${notes.trim()}` : '',
       ]
         .filter(Boolean)
@@ -128,27 +127,7 @@ function ContactPageContent() {
   };
 
   return (
-    <main className="flex-1">
-      <section className="bg-[#1B3B6F] text-white py-12 lg:py-16 border-b border-white/10">
-        <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5">
-          <p className="text-xs font-semibold text-[#E69F00] mb-2">
-            Contact &amp; Free Quote
-          </p>
-          <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-white text-balance max-w-2xl">
-            Request Your Free On-Site Painting Quote
-          </h1>
-          <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl">
-            Call or message us on WhatsApp Business at{' '}
-            <span className="font-mono text-white">
-              {BUSINESS_INFO.phones[0].display}
-            </span>
-            , or configure your project scope below to prepare a quote request
-            for {BUSINESS_INFO.legalName} in Melbourne.
-          </p>
-        </div>
-      </section>
-
-      <section className="bg-[#F4F5F7] text-[#141820] py-14 lg:py-20">
+    <section className="bg-[#F4F5F7] text-[#141820] py-14 lg:py-20">
         <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* Left Column: Business Card Contact Directory */}
           <div className="lg:col-span-5 bg-[#141820] text-white rounded-xl p-6 sm:p-8 border border-white/10">
@@ -214,7 +193,7 @@ function ContactPageContent() {
                 Free Quote Builder
               </p>
               <h2 className="font-display text-2xl font-semibold text-[#141820] mt-1">
-                Configure your painting requirements
+                Tell us about your painting project
               </h2>
             </div>
 
@@ -248,12 +227,6 @@ function ContactPageContent() {
                 </div>
 
                 <div className="bg-[#F4F5F7] border border-[#141820]/10 rounded-lg p-4 text-sm text-[#141820]/85 space-y-1.5">
-                  <p>
-                    <span className="text-[#141820]/55">Sector:</span> {sector}
-                  </p>
-                  <p>
-                    <span className="text-[#141820]/55">Scope:</span> {scope}
-                  </p>
                   <p>
                     <span className="text-[#141820]/55">Contact:</span> {contact}
                   </p>
@@ -367,58 +340,6 @@ function ContactPageContent() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <span className="block text-sm font-medium text-[#141820] mb-1.5">
-                      Property Type
-                    </span>
-                    <div className="grid grid-cols-2 gap-1 p-1 bg-[#E4E7EC] border border-[#141820]/10 rounded-lg">
-                      {(['Domestic', 'Commercial'] as const).map((item) => (
-                        <button
-                          key={item}
-                          type="button"
-                          onClick={() => setSector(item)}
-                          className={`py-2.5 px-3 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                            sector === item
-                              ? 'bg-[#1B3B6F] text-white'
-                              : 'text-[#141820]/70 hover:text-[#141820]'
-                          }`}
-                        >
-                          {item}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div>
-                    <span className="block text-sm font-medium text-[#141820] mb-1.5">
-                      Painting Scope
-                    </span>
-                    <div className="grid grid-cols-3 gap-1 p-1 bg-[#E4E7EC] border border-[#141820]/10 rounded-lg">
-                      {(
-                        [
-                          {value: 'Interior', label: 'Interior'},
-                          {value: 'Exterior', label: 'Exterior'},
-                          {value: 'Interior & Exterior', label: 'Both'},
-                        ] as const
-                      ).map((item) => (
-                        <button
-                          key={item.value}
-                          type="button"
-                          onClick={() => setScope(item.value)}
-                          className={`py-2.5 px-2 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                            scope === item.value
-                              ? 'bg-[#1B3B6F] text-white'
-                              : 'text-[#141820]/70 hover:text-[#141820]'
-                          }`}
-                        >
-                          {item.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
                 <div>
                   <label
                     htmlFor="quote-suburb"
@@ -444,7 +365,7 @@ function ContactPageContent() {
                     htmlFor="quote-notes"
                     className="block text-sm font-medium text-[#141820] mb-1.5"
                   >
-                    Project Notes{' '}
+                    Project Details{' '}
                     <span className="text-[#141820]/45 font-normal">
                       (Rooms, surfaces, preferred timing)
                     </span>
@@ -454,7 +375,7 @@ function ContactPageContent() {
                     rows={3}
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
-                    placeholder="e.g. 3-bedroom house interior repaint, walls and ceilings, looking to start next month."
+                    placeholder="e.g. epoxy floor coating, flaking exterior paint, or 3-bedroom interior repaint."
                     className="w-full px-3.5 py-3 text-sm bg-[#F8F9FA] border border-[#141820]/15 rounded-lg text-[#141820] placeholder:text-[#141820]/40 focus:outline-none focus:bg-white focus:border-[#1B3B6F] transition-colors resize-y"
                   />
                 </div>
@@ -474,19 +395,14 @@ function ContactPageContent() {
             )}
           </div>
         </div>
-      </section>
-    </main>
+    </section>
   );
 }
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <Suspense fallback={<div className="flex-1 bg-[#F4F5F7]" />}>
-        <ContactPageContent />
-      </Suspense>
-      <Footer />
-    </div>
+    <Suspense fallback={<div className="flex-1 bg-[#F4F5F7]" />}>
+      <ContactPageContent />
+    </Suspense>
   );
 }

@@ -21,6 +21,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      path: '/house-painters-melbourne',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      path: '/residential-painting-melbourne',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      path: '/services/epoxy-flooring-melbourne',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      path: '/services/renovation-painting-melbourne',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     {path: '/projects', changeFrequency: 'monthly', priority: 0.8},
     {path: '/about', changeFrequency: 'yearly', priority: 0.6},
     {path: '/faqs', changeFrequency: 'monthly', priority: 0.6},

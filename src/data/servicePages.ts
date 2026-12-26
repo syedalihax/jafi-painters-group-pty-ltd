@@ -2,6 +2,8 @@ import type {FaqItem} from './businessInfo';
 
 export interface ServicePageData {
   slug: string;
+  route?: string;
+  quoteScope?: 'Interior' | 'Exterior' | 'Interior & Exterior';
   title: string;
   h1: string;
   description: string;
@@ -238,6 +240,254 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         question: 'What preparation is required in an occupied commercial property?',
         answer:
           'Preparation may include protection, repairs, cleaning, sanding and priming. The work plan should identify affected areas, access and daily close-down requirements.',
+      },
+    ],
+  },
+  'house-painters-melbourne': {
+    slug: 'house-painters-melbourne',
+    route: '/house-painters-melbourne',
+    quoteScope: 'Interior & Exterior',
+    title: 'House Painters Melbourne | Jafi Painters',
+    h1: 'House Painters in Melbourne',
+    description:
+      'Melbourne house painters for interior, exterior and residential repainting. Ask about preparation, coatings and a free on-site quote.',
+    eyebrow: 'House Painters · Melbourne',
+    intro:
+      'Jafi Painters Group provides careful house painting across Melbourne, with preparation, coating selection and daily work planning matched to the property and its surfaces.',
+    includedTitle: 'What a Melbourne house painting service can include',
+    included: [
+      'Interior walls, ceilings, doors, frames and trim',
+      'Exterior walls, weatherboards, render, fascia and eaves',
+      'Surface repairs, sanding, priming and protection before coating',
+      'Clear preparation and coating recommendations after inspection',
+    ],
+    surfacesTitle: 'Common house painting surfaces',
+    surfaces: [
+      'Plasterboard walls and ceilings',
+      'Timber doors, frames and weatherboards',
+      'Rendered and masonry exterior walls',
+      'Fascia, eaves, pergolas and trim',
+    ],
+    preparationTitle: 'How house painting preparation is handled',
+    preparation: [
+      'Inspect the property, surfaces and existing coating condition',
+      'Protect floors, furniture, fixtures and adjoining finishes',
+      'Repair, fill, clean and prime surfaces as the substrate requires',
+      'Apply the agreed coating system and complete a final inspection',
+    ],
+    quoteSteps: [
+      'Describe the rooms, exterior areas and visible surface concerns',
+      'Arrange a free on-site measure and scope inspection',
+      'Confirm the preparation, coating system and written quote',
+    ],
+    relatedProjectIds: ['project-01', 'project-02', 'project-05'],
+    faqs: [
+      {
+        id: 'house-painters-quote',
+        category: 'Quotes & Pricing',
+        question: 'How is a house painting quote prepared?',
+        answer:
+          'A quote is based on the areas, surface condition, preparation, access and coating system. A free on-site inspection confirms the scope before a written quote is provided.',
+      },
+      {
+        id: 'house-painters-occupied',
+        category: 'Quotes & Pricing',
+        question: 'Can a house be painted while it is occupied?',
+        answer:
+          'Yes. The work can be staged around daily routines, access and furniture movement. The practical sequence should be agreed before work begins.',
+      },
+      {
+        id: 'house-painters-preparation',
+        category: 'Preparation',
+        question: 'Why is preparation important for house painting?',
+        answer:
+          'Preparation helps coatings adhere evenly and improves the final finish. It can include cleaning, repairs, sanding, filling, masking and priming.',
+      },
+    ],
+  },
+  'residential-painting-melbourne': {
+    slug: 'residential-painting-melbourne',
+    route: '/residential-painting-melbourne',
+    quoteScope: 'Interior & Exterior',
+    title: 'Residential Painting Melbourne | Jafi Painters',
+    h1: 'Residential Painting in Melbourne',
+    description:
+      'Residential painting in Melbourne for occupied homes, renovations, apartments and pre-sale refreshes. Request a free on-site quote.',
+    eyebrow: 'Residential Painting · Melbourne',
+    intro:
+      'Residential painting should fit the way a household uses its property. Jafi Painters Group plans protection, preparation and coating work around occupied homes, renovations and practical access requirements.',
+    includedTitle: 'What residential painting can include',
+    included: [
+      'Whole-home or room-by-room interior repainting',
+      'Exterior refreshes, weatherboards, render and trim',
+      'Pre-sale painting and renovation touch-ups',
+      'Daily protection and tidy work-area pack-down',
+    ],
+    surfacesTitle: 'Common residential surfaces',
+    surfaces: [
+      'Living areas, bedrooms, kitchens and hallways',
+      'Ceilings, doors, frames, skirting and architraves',
+      'Weatherboards, render and exterior timber',
+      'Fences, pergolas and selected outdoor surfaces',
+    ],
+    preparationTitle: 'How residential preparation is handled',
+    preparation: [
+      'Discuss rooms, surfaces, timing and household access',
+      'Protect floors, furniture, fixtures and adjoining areas',
+      'Repair, fill, sand, clean and prime where required',
+      'Complete the agreed coating system and final room check',
+    ],
+    quoteSteps: [
+      'Share the property type, rooms and preferred timing',
+      'Arrange a free on-site inspection and measure',
+      'Confirm the scope, coating system and written quote',
+    ],
+    relatedProjectIds: ['project-01', 'project-03', 'project-05'],
+    faqs: [
+      {
+        id: 'residential-quote',
+        category: 'Quotes & Pricing',
+        question: 'What should I provide for a residential painting quote?',
+        answer:
+          'Provide the property type, rooms or exterior areas, surface condition and preferred timing. An on-site inspection confirms the preparation and final scope.',
+      },
+      {
+        id: 'residential-renovation',
+        category: 'Preparation',
+        question: 'Can painting be included in a home renovation?',
+        answer:
+          'Yes. Painting can be staged after plastering, carpentry or other surface work. The sequence should be coordinated so coatings are applied to finished, ready surfaces.',
+      },
+      {
+        id: 'residential-pre-sale',
+        category: 'Quotes & Pricing',
+        question: 'Can painting help prepare a house for sale?',
+        answer:
+          'A targeted repaint can refresh key rooms and visible surfaces. The most useful scope depends on the property condition and the areas buyers will notice first.',
+      },
+    ],
+  },
+  'epoxy-flooring-melbourne': {
+    slug: 'epoxy-flooring-melbourne',
+    route: '/services/epoxy-flooring-melbourne',
+    quoteScope: 'Interior & Exterior',
+    title: 'Epoxy Flooring Melbourne | Jafi Painters',
+    h1: 'Epoxy Flooring in Melbourne',
+    description:
+      'Epoxy flooring in Melbourne for garages, workshops, commercial floors and selected renovation projects. Ask about preparation and a free quote.',
+    eyebrow: 'Epoxy Flooring · Melbourne',
+    intro:
+      'Epoxy flooring depends on correct substrate preparation and a system matched to traffic, moisture and intended use. Jafi Painters Group can assess the floor and recommend a suitable coating scope.',
+    includedTitle: 'What an epoxy flooring service can include',
+    included: [
+      'Floor condition and moisture assessment before coating',
+      'Grinding, cleaning and repair of suitable concrete surfaces',
+      'Primer, build coats and selected topcoat systems',
+      'Garage, workshop, storage and commercial floor applications',
+    ],
+    surfacesTitle: 'Common epoxy flooring applications',
+    surfaces: [
+      'Residential garages and storage areas',
+      'Workshops and utility rooms',
+      'Retail and commercial floor areas',
+      'Selected concrete renovation surfaces',
+    ],
+    preparationTitle: 'How epoxy floor preparation is handled',
+    preparation: [
+      'Inspect cracks, coatings, contamination and moisture risk',
+      'Prepare the concrete by grinding or other suitable methods',
+      'Repair defects and remove dust or loose material',
+      'Apply the agreed epoxy system under suitable conditions',
+    ],
+    quoteSteps: [
+      'Describe the floor area, existing coating and intended use',
+      'Arrange an on-site assessment of condition and access',
+      'Confirm the preparation, system and written quote',
+    ],
+    relatedProjectIds: [],
+    faqs: [
+      {
+        id: 'epoxy-assessment',
+        category: 'Preparation',
+        question: 'What needs to be assessed before epoxy flooring?',
+        answer:
+          'The floor should be checked for moisture, contamination, cracks, old coatings and the intended traffic. The assessment determines whether preparation and a suitable system can proceed.',
+      },
+      {
+        id: 'epoxy-garage',
+        category: 'Preparation',
+        question: 'Can epoxy flooring be used in a garage?',
+        answer:
+          'Epoxy systems are commonly considered for garages, but the floor condition and intended use must be assessed before selecting the coating system.',
+      },
+      {
+        id: 'epoxy-preparation',
+        category: 'Preparation',
+        question: 'Why is concrete preparation critical for epoxy flooring?',
+        answer:
+          'Epoxy needs a clean, sound and properly profiled surface. Grinding, repairs and dust removal help the coating adhere and perform as intended.',
+      },
+    ],
+  },
+  'renovation-painting-melbourne': {
+    slug: 'renovation-painting-melbourne',
+    route: '/services/renovation-painting-melbourne',
+    quoteScope: 'Interior & Exterior',
+    title: 'Renovation Painting Melbourne | Jafi Painters',
+    h1: 'Renovation Painting in Melbourne',
+    description:
+      'Renovation painting in Melbourne for updated rooms, repairs, extensions and whole-property refreshes. Ask for a free on-site quote.',
+    eyebrow: 'Renovation Painting · Melbourne',
+    intro:
+      'Renovation painting brings fresh finishes to completed building work. Jafi Painters Group coordinates surface readiness, protection and coating sequence so paint is applied after the relevant trades have finished.',
+    includedTitle: 'What renovation painting can include',
+    included: [
+      'New and repaired plasterboard surfaces',
+      'Walls, ceilings, doors, frames and trim after renovation work',
+      'Feature areas, colour changes and finish upgrades',
+      'Protection and staged access around other trades',
+    ],
+    surfacesTitle: 'Common renovation painting surfaces',
+    surfaces: [
+      'New and repaired plasterboard',
+      'Kitchen, living and bedroom walls',
+      'Doors, frames, skirting and architraves',
+      'Updated exterior surfaces and trims',
+    ],
+    preparationTitle: 'How renovation preparation is handled',
+    preparation: [
+      'Confirm that plastering, carpentry and repairs are complete',
+      'Protect new fixtures, floors and completed joinery',
+      'Patch, sand, clean and prime surfaces as required',
+      'Apply the agreed coating system in the correct sequence',
+    ],
+    quoteSteps: [
+      'Describe the renovation stage, rooms and completed trades',
+      'Arrange an on-site inspection for surface readiness',
+      'Confirm preparation, coatings and the written quote',
+    ],
+    relatedProjectIds: ['project-01', 'project-03', 'project-05'],
+    faqs: [
+      {
+        id: 'renovation-stage',
+        category: 'Preparation',
+        question: 'When should painting happen during a renovation?',
+        answer:
+          'Painting should follow completed plastering, repairs and relevant carpentry work. The sequence should leave surfaces clean, dry and ready for preparation.',
+      },
+      {
+        id: 'renovation-new-plaster',
+        category: 'Preparation',
+        question: 'Does new plaster need special preparation?',
+        answer:
+          'New plaster commonly needs suitable drying, sanding and priming before topcoats. The exact preparation depends on the substrate and coating system.',
+      },
+      {
+        id: 'renovation-quote',
+        category: 'Quotes & Pricing',
+        question: 'What information is needed for a renovation quote?',
+        answer:
+          'Provide the renovation stage, rooms or surfaces, completed trades and any repairs or colour requirements. An on-site inspection confirms readiness and scope.',
       },
     ],
   },

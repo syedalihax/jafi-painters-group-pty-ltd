@@ -20,7 +20,10 @@ function getRelatedProjects(ids: string[]): ProjectItem[] {
 
 export default function ServicePage({data}: ServicePageProps) {
   const relatedProjects = getRelatedProjects(data.relatedProjectIds);
-  const serviceUrl = new URL(`/services/${data.slug}`, SITE_URL).href;
+  const serviceUrl = new URL(
+    data.route ?? `/services/${data.slug}`,
+    SITE_URL
+  ).href;
   const serviceJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -34,11 +37,12 @@ export default function ServicePage({data}: ServicePageProps) {
     },
   };
   const quoteScope =
-    data.slug === 'commercial-painting'
+    data.quoteScope ??
+    (data.slug === 'commercial-painting'
       ? 'Commercial & Strata'
       : data.slug === 'exterior-painting'
         ? 'Exterior'
-        : 'Interior';
+        : 'Interior');
 
   return (
     <div className="min-h-screen flex flex-col">

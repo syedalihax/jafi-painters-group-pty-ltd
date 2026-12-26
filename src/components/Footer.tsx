@@ -46,7 +46,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services?tab=domestic-residential"
+                  href="/residential-painting-melbourne"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
                   Domestic & Residential
@@ -58,6 +58,22 @@ export default function Footer() {
                   className="hover:text-white hover:underline underline-offset-4"
                 >
                   Commercial & Strata
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/services/epoxy-flooring-melbourne"
+                  className="hover:text-white hover:underline underline-offset-4"
+                >
+                  Epoxy Flooring
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/services/renovation-painting-melbourne"
+                  className="hover:text-white hover:underline underline-offset-4"
+                >
+                  Renovation Painting
                 </Link>
               </li>
             </ul>

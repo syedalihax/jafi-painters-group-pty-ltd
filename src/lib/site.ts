@@ -5,7 +5,7 @@ export const SITE_DESCRIPTION =
   'Melbourne house painters for interior, exterior and commercial painting. Request a free quote from Jafi Painters Group.';
 export const SITE_URL = new URL(
   process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
-    'https://jafi-painters-group-pty-ltd.vercel.app'
+    'https://www.jafipainters.com.au'
 );
 export const SOCIAL_IMAGE_PATH = '/images/hero/interior-painter.jpg';
 

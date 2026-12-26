@@ -8,6 +8,13 @@ The projects page contains illustrative sample content and AI-generated images. 
 
 - [Home](/)
 - [Services](/services)
+- [House Painters Melbourne](/house-painters-melbourne)
+- [Residential Painting Melbourne](/residential-painting-melbourne)
+- [Interior Painting Melbourne](/services/interior-painting)
+- [Exterior Painting Melbourne](/services/exterior-painting)
+- [Commercial Painting Melbourne](/services/commercial-painting)
+- [Epoxy Flooring Melbourne](/services/epoxy-flooring-melbourne)
+- [Renovation Painting Melbourne](/services/renovation-painting-melbourne)
 - [Projects](/projects)
 - [About](/about)
 - [FAQs](/faqs)

@@ -21,7 +21,7 @@ npm run build
 npm start
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS origin when using a custom domain. The default is `https://jafi-painters-group-pty-ltd.vercel.app`.
+Set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS origin when using a custom domain. The default is `https://www.jafipainters.com.au`.
 
 ## Main pages
 
