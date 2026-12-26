@@ -6,6 +6,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     {path: '/', changeFrequency: 'monthly', priority: 1},
     {path: '/services', changeFrequency: 'monthly', priority: 0.9},
+    {
+      path: '/services/interior-painting',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      path: '/services/exterior-painting',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      path: '/services/commercial-painting',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     {path: '/projects', changeFrequency: 'monthly', priority: 0.8},
     {path: '/about', changeFrequency: 'yearly', priority: 0.6},
     {path: '/faqs', changeFrequency: 'monthly', priority: 0.6},
