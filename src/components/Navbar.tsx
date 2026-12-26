@@ -51,69 +51,73 @@ export default function Navbar() {
   }, [pathname]);
 
   return (
-    <header className="sticky top-0 z-40 bg-[#141820]/95 backdrop-blur-sm border-b border-white/12">
-      <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5 h-16 flex items-center justify-between gap-8">
-        <Link
-          href="/"
-          className="font-display text-lg font-semibold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E69F00]"
-        >
-          {BUSINESS_INFO.shortName}
-        </Link>
-
-        <nav
-          aria-label="Primary navigation"
-          className="hidden md:flex items-center gap-7 text-sm font-medium text-[#B8C2D1]"
-        >
-          {NAV_LINKS.map((item) => {
-            const isActive =
-              item.href === '/'
-                ? pathname === '/'
-                : pathname.startsWith(item.href);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`py-1 transition-colors duration-150 whitespace-nowrap shrink-0 hover:text-white hover:underline underline-offset-4 ${
-                  isActive ? 'text-[#E69F00] underline underline-offset-4' : ''
-                }`}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-        </nav>
-
-        <div className="flex items-center gap-3 shrink-0">
-          <a
-            href={BUSINESS_INFO.whatsapp.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackWhatsAppClick('navbar_desktop')}
-            className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold bg-[#25D366] hover:bg-[#1FB858] text-[#0D1016] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0"
+    <>
+      <header className="sticky top-0 z-40 bg-[#141820]/95 backdrop-blur-sm border-b border-white/12">
+        <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5 h-16 flex items-center justify-between gap-8">
+          <Link
+            href="/"
+            className="font-display text-lg font-semibold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E69F00]"
           >
-            <WhatsAppIcon className="w-4 h-4 shrink-0" />
-            <span>WhatsApp</span>
-          </a>
+            {BUSINESS_INFO.shortName}
+          </Link>
 
-          <button
-            ref={menuButtonRef}
-            type="button"
-            onClick={() => setMobileOpen((prev) => !prev)}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-navigation"
-            aria-label={
-              mobileOpen ? 'Close navigation menu' : 'Open navigation menu'
-            }
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 text-white rounded-lg hover:bg-white/10 transition-colors duration-150 cursor-pointer"
+          <nav
+            aria-label="Primary navigation"
+            className="hidden md:flex items-center gap-7 text-sm font-medium text-[#B8C2D1]"
           >
-            {mobileOpen ? (
-              <X className="w-5 h-5" />
-            ) : (
-              <Menu className="w-5 h-5" />
-            )}
-          </button>
+            {NAV_LINKS.map((item) => {
+              const isActive =
+                item.href === '/'
+                  ? pathname === '/'
+                  : pathname.startsWith(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`py-1 transition-colors duration-150 whitespace-nowrap shrink-0 hover:text-white hover:underline underline-offset-4 ${
+                    isActive
+                      ? 'text-[#E69F00] underline underline-offset-4'
+                      : ''
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
+
+          <div className="flex items-center gap-3 shrink-0">
+            <a
+              href={BUSINESS_INFO.whatsapp.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('navbar_desktop')}
+              className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold bg-[#25D366] hover:bg-[#1FB858] text-[#0D1016] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              <WhatsAppIcon className="w-4 h-4 shrink-0" />
+              <span>WhatsApp</span>
+            </a>
+
+            <button
+              ref={menuButtonRef}
+              type="button"
+              onClick={() => setMobileOpen((prev) => !prev)}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
+              aria-label={
+                mobileOpen ? 'Close navigation menu' : 'Open navigation menu'
+              }
+              className="md:hidden inline-flex items-center justify-center w-11 h-11 text-white rounded-lg hover:bg-white/10 transition-colors duration-150 cursor-pointer"
+            >
+              {mobileOpen ? (
+                <X className="w-5 h-5" />
+              ) : (
+                <Menu className="w-5 h-5" />
+              )}
+            </button>
+          </div>
         </div>
-      </div>
+      </header>
 
       <div
         className={`md:hidden fixed inset-0 z-50 transition-opacity duration-300 motion-reduce:transition-none ${
@@ -196,6 +200,6 @@ export default function Navbar() {
           </nav>
         </div>
       </div>
-    </header>
+    </>
   );
 }
