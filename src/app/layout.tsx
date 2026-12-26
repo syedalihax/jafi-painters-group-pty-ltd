@@ -60,7 +60,9 @@ export const metadata: Metadata = {
     images: [SOCIAL_IMAGE_PATH],
   },
   icons: {
-    icon: '/favicon.svg',
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
   },
 };
 
