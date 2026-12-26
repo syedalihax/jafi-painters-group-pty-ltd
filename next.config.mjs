@@ -1,0 +1,44 @@
+const nextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/services',
+        has: [{type: 'query', key: 'tab', value: 'interior'}],
+        destination: '/services/interior-painting',
+        permanent: true,
+      },
+      {
+        source: '/services',
+        has: [{type: 'query', key: 'tab', value: 'interior-painting'}],
+        destination: '/services/interior-painting',
+        permanent: true,
+      },
+      {
+        source: '/services',
+        has: [{type: 'query', key: 'tab', value: 'exterior'}],
+        destination: '/services/exterior-painting',
+        permanent: true,
+      },
+      {
+        source: '/services',
+        has: [{type: 'query', key: 'tab', value: 'exterior-painting'}],
+        destination: '/services/exterior-painting',
+        permanent: true,
+      },
+      {
+        source: '/services',
+        has: [{type: 'query', key: 'tab', value: 'commercial'}],
+        destination: '/services/commercial-painting',
+        permanent: true,
+      },
+      {
+        source: '/services',
+        has: [{type: 'query', key: 'tab', value: 'commercial-strata'}],
+        destination: '/services/commercial-painting',
+        permanent: true,
+      },
+    ];
+  },
+};
+
+export default nextConfig;

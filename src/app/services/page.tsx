@@ -13,6 +13,19 @@ import {
   SERVICES,
 } from '../../data/businessInfo';
 
+function getDedicatedServiceHref(serviceId: string): string | null {
+  if (serviceId === 'interior-painting') {
+    return '/services/interior-painting';
+  }
+  if (serviceId === 'exterior-painting') {
+    return '/services/exterior-painting';
+  }
+  if (serviceId === 'commercial-strata') {
+    return '/services/commercial-painting';
+  }
+  return null;
+}
+
 function ServicesPageContent() {
   const searchParams = useSearchParams();
   const tabParam = searchParams.get('tab');
@@ -34,6 +47,7 @@ function ServicesPageContent() {
 
   const activeService =
     SERVICES.find((s) => s.id === activeServiceId) ?? SERVICES[0];
+  const dedicatedServiceHref = getDedicatedServiceHref(activeService.id);
 
   return (
     <main className="flex-1">
@@ -128,25 +142,35 @@ function ServicesPageContent() {
                   </p>
                 </div>
 
-                <Link
-                  href={`/contact?scope=${encodeURIComponent(
-                    activeService.category === 'exterior'
-                      ? 'Exterior'
-                      : activeService.category === 'commercial'
-                        ? 'Interior & Exterior'
-                        : 'Interior'
-                  )}&sector=${encodeURIComponent(
-                    activeService.category === 'commercial'
-                      ? 'Commercial'
-                      : 'Domestic'
-                  )}&note=${encodeURIComponent(
-                    `Service requested: ${activeService.title}`
-                  )}`}
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold bg-[#E69F00] text-[#141820] rounded-lg hover:bg-[#CF8F00] transition-colors whitespace-nowrap shrink-0"
-                >
-                  <span>Quote This Service</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+                <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+                  {dedicatedServiceHref && (
+                    <Link
+                      href={dedicatedServiceHref}
+                      className="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold border border-[#1B3B6F] text-[#1B3B6F] rounded-lg hover:bg-[#1B3B6F] hover:text-white transition-colors whitespace-nowrap"
+                    >
+                      View Dedicated Page
+                    </Link>
+                  )}
+                  <Link
+                    href={`/contact?scope=${encodeURIComponent(
+                      activeService.category === 'exterior'
+                        ? 'Exterior'
+                        : activeService.category === 'commercial'
+                          ? 'Interior & Exterior'
+                          : 'Interior'
+                    )}&sector=${encodeURIComponent(
+                      activeService.category === 'commercial'
+                        ? 'Commercial'
+                        : 'Domestic'
+                    )}&note=${encodeURIComponent(
+                      `Service requested: ${activeService.title}`
+                    )}`}
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold bg-[#E69F00] text-[#141820] rounded-lg hover:bg-[#CF8F00] transition-colors whitespace-nowrap"
+                  >
+                    <span>Quote This Service</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

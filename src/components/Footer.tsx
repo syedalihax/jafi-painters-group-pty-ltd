@@ -29,7 +29,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
-                  href="/services?tab=interior"
+                  href="/services/interior-painting"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
                   Interior Painting
@@ -37,7 +37,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services?tab=exterior"
+                  href="/services/exterior-painting"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
                   Exterior Painting
@@ -45,7 +45,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services?tab=domestic"
+                  href="/services?tab=domestic-residential"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
                   Domestic & Residential
@@ -53,7 +53,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services?tab=commercial"
+                  href="/services/commercial-painting"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
                   Commercial & Strata

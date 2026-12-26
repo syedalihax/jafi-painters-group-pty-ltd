@@ -17,6 +17,19 @@ import {
   SERVICES,
 } from '../data/businessInfo';
 
+function getServiceHref(serviceId: string): string {
+  if (serviceId === 'interior-painting') {
+    return '/services/interior-painting';
+  }
+  if (serviceId === 'exterior-painting') {
+    return '/services/exterior-painting';
+  }
+  if (serviceId === 'commercial-strata') {
+    return '/services/commercial-painting';
+  }
+  return '/services?tab=domestic-residential';
+}
+
 export default function HomePage() {
   const [selectedSwatch, setSelectedSwatch] = useState<ArchitecturalSwatch>(
     ARCHITECTURAL_SWATCHES[1]
@@ -137,7 +150,7 @@ export default function HomePage() {
                       </div>
                       <div className="pt-3 border-t border-[#141820]/10 flex items-center justify-between gap-3">
                         <Link
-                          href={`/services?tab=${service.id}`}
+                          href={getServiceHref(service.id)}
                           className="text-xs font-semibold text-[#141820] underline underline-offset-4 hover:text-[#1B3B6F]"
                         >
                           Read Prep Specs
