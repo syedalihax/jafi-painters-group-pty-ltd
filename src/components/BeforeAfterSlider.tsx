@@ -39,8 +39,23 @@ export default function BeforeAfterSlider({
         onPointerUp={() => setDragging(false)}
         onPointerCancel={() => setDragging(false)}
         onPointerLeave={() => setDragging(false)}
+        onKeyDown={(event) => {
+          if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            setSliderPos((position) => Math.max(5, position - 5));
+          }
+          if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            setSliderPos((position) => Math.min(95, position + 5));
+          }
+        }}
+        role="slider"
+        tabIndex={0}
+        aria-valuemin={5}
+        aria-valuemax={95}
+        aria-valuenow={sliderPos}
         aria-label={`Before and after images for ${project.title}`}
-        className="relative w-full aspect-[16/10] overflow-hidden bg-[#0D1016] select-none touch-none cursor-ew-resize"
+        className="relative w-full aspect-[16/10] overflow-hidden bg-[#0D1016] select-none touch-none cursor-ew-resize focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#E69F00]"
       >
         <Image
           src={project.afterImage}
@@ -80,57 +95,6 @@ export default function BeforeAfterSlider({
         <div className="absolute bottom-3 right-3 px-2.5 py-1 text-xs font-semibold bg-[#E69F00] text-[#141820] rounded">
           After
         </div>
-      </div>
-
-      <div className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#141820]">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setSliderPos(92)}
-            aria-pressed={sliderPos >= 80}
-            className={`px-3 py-1.5 text-xs font-medium rounded-md border transition-colors cursor-pointer ${
-              sliderPos >= 80
-                ? 'bg-white text-[#141820] border-white'
-                : 'border-white/20 text-white/80 hover:border-white/40'
-            }`}
-          >
-            Show Before
-          </button>
-          <button
-            type="button"
-            onClick={() => setSliderPos(50)}
-            aria-pressed={sliderPos > 20 && sliderPos < 80}
-            className={`px-3 py-1.5 text-xs font-medium rounded-md border transition-colors cursor-pointer ${
-              sliderPos > 20 && sliderPos < 80
-                ? 'bg-white text-[#141820] border-white'
-                : 'border-white/20 text-white/80 hover:border-white/40'
-            }`}
-          >
-            50 / 50
-          </button>
-          <button
-            type="button"
-            onClick={() => setSliderPos(8)}
-            aria-pressed={sliderPos <= 20}
-            className={`px-3 py-1.5 text-xs font-medium rounded-md border transition-colors cursor-pointer ${
-              sliderPos <= 20
-                ? 'bg-[#E69F00] text-[#141820] border-[#E69F00]'
-                : 'border-white/20 text-white/80 hover:border-white/40'
-            }`}
-          >
-            Show After
-          </button>
-        </div>
-
-        <input
-          type="range"
-          min={5}
-          max={95}
-          value={sliderPos}
-          onChange={(event) => setSliderPos(Number(event.target.value))}
-          aria-label={`Before and after comparison for ${project.title}`}
-          className="w-full sm:w-40 accent-[#E69F00] cursor-pointer"
-        />
       </div>
     </div>
   );
