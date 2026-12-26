@@ -194,19 +194,23 @@ function getProjectCategory(category: string): ProjectItem['category'] {
 export const PROJECTS: ProjectItem[] = projectPortfolio.projects.map(
   (project) => {
     const imagePath = `/images/projects/${project.id}`;
+    const category = getProjectCategory(project.category);
+    const projectDescription = `${category} painting on ${project.surfacesCompleted}, illustrative ${project.duration} example`;
+
+    // TODO(client): Confirm which projects are real, then provide verified suburb, date, scope, consent and source photos.
     return {
       id: project.id,
       title: project.title,
-      category: getProjectCategory(project.category),
-      location: project.location,
-      duration: project.turnaround,
+      category,
+      location: 'Melbourne',
+      duration: project.duration,
       surfaces: project.surfacesCompleted,
       coatings: project.coatingSystem,
       summary: project.description,
       beforeImage: `${imagePath}/before.jpg`,
-      beforeAlt: `${project.title} before painting`,
+      beforeAlt: `Illustrative before image for ${project.title}: ${projectDescription}`,
       afterImage: `${imagePath}/after.jpg`,
-      afterAlt: `${project.title} after painting`,
+      afterAlt: `Illustrative after image for ${project.title}: ${projectDescription}`,
     };
   }
 );

@@ -61,8 +61,10 @@ export default function ProjectsPage() {
         <section className="bg-[#F4F5F7] text-[#141820] py-12 lg:py-16">
           <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5">
             <p className="mb-8 rounded-lg border border-[#E69F00]/40 bg-white px-5 py-4 text-sm leading-relaxed text-[#141820]/75">
-              {PROJECT_PORTFOLIO_NOTE}
+              {PROJECT_PORTFOLIO_NOTE} Suburb names are not shown until the client confirms them.
             </p>
+
+            {/* TODO(client): Confirm each project's real status and provide the verified suburb for every project that can be published. */}
 
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8">
               <div>
