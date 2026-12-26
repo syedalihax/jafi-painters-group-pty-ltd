@@ -43,12 +43,12 @@ function ServicesPageContent() {
             Services · Interior &amp; Exterior
           </p>
           <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-white text-balance max-w-2xl">
-            Domestic &amp; Commercial Painting Services
+            Painting &amp; Flooring Services in Melbourne
           </h1>
           <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl leading-relaxed">
-            Select any service below to inspect included surface preparation,
-            coating systems, and recommended finishes before booking your free
-            on-site quote.
+            Explore painting and flooring services for Melbourne homes,
+            commercial spaces, strata properties and renovation projects before
+            booking your free on-site quote.
           </p>
         </div>
       </section>

@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import {createPageMetadata} from '../../lib/site';
 
 export const metadata: Metadata = createPageMetadata(
-  'Interior & Exterior Painting Services',
-  'Explore domestic and commercial interior, exterior, residential, and strata painting services, preparation details, and coating recommendations.',
+  'Painting & Epoxy Flooring Services Melbourne | Jafi Painters',
+  'Painting and epoxy flooring services in Melbourne for homes, offices, strata and renovation projects. Request a free quote.',
   '/services'
 );
 

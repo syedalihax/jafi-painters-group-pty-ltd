@@ -27,10 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
-  title: {
-    default: 'Residential & Commercial Painting | Jafi Painters Group',
-    template: `%s | ${SITE_NAME}`,
-  },
+  title: 'House Painters Melbourne | Jafi Painters Group',
   description: SITE_DESCRIPTION,
   alternates: {
     canonical: '/',
@@ -40,7 +37,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: 'Residential & Commercial Painting | Jafi Painters Group',
+    title: 'House Painters Melbourne | Jafi Painters Group',
     description: SITE_DESCRIPTION,
     type: 'website',
     siteName: SITE_NAME,
@@ -57,7 +54,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Residential & Commercial Painting | Jafi Painters Group',
+    title: 'House Painters Melbourne | Jafi Painters Group',
     description: SITE_DESCRIPTION,
     images: [SOCIAL_IMAGE_PATH],
   },

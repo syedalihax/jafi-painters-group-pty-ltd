@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import {createPageMetadata} from '../../lib/site';
 
 export const metadata: Metadata = createPageMetadata(
-  'Contact & Request a Free Painting Quote',
-  'Contact Jafi Painters Group by phone, WhatsApp, or email, and prepare a free painting quote request for your property.',
+  'Painting Quotes Melbourne | Jafi Painters Group',
+  'Request a free Melbourne painting quote by phone, WhatsApp or email, and prepare your project details for Jafi Painters Group.',
   '/contact'
 );
 

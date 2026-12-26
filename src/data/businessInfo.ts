@@ -66,7 +66,7 @@ export interface FaqItem {
 export const BUSINESS_INFO = {
   legalName: 'Jafi Painters Group PTY LTD',
   shortName: 'Jafi Painters Group',
-  country: 'Australia',
+  country: 'Melbourne',
   tagline: 'Interior & Exterior · Domestic & Commercial',
   offer: 'Free Quote',
   email: 'jafipainters@gmail.com',

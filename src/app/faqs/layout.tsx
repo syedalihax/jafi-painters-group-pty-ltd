@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import {createPageMetadata} from '../../lib/site';
 
 export const metadata: Metadata = createPageMetadata(
-  'Painting Quotes, Preparation & Scheduling FAQs',
-  'Answers about painting quotes, preparation, coating systems, occupied homes, and commercial painting schedules.',
+  'Painting FAQs Melbourne | Jafi Painters Group',
+  'Answers about Melbourne painting quotes, preparation, coating systems, occupied homes and commercial schedules.',
   '/faqs'
 );
 

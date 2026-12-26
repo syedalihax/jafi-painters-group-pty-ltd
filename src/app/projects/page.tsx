@@ -44,8 +44,8 @@ export default function ProjectsPage() {
                 Before &amp; After Transformations
               </h1>
               <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl">
-                Explore six interior and exterior examples, compare each finish,
-                and review the project details.
+                Explore illustrative Melbourne interior and exterior examples,
+                compare each finish, and review the project details.
               </p>
             </div>
             <Link

@@ -49,12 +49,12 @@ export default function HomePage() {
           <div className="relative z-10 w-full max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5 py-12 sm:py-16 lg:py-20">
             <div className="max-w-2xl">
               <h1 className="font-display text-[clamp(2.25rem,4.5vw,4rem)] font-semibold leading-[1.06] tracking-tight text-white text-balance">
-                Craft-Focused House &amp; Commercial Painters.
+                House Painters in Melbourne
               </h1>
               <p className="mt-4 text-base sm:text-lg text-[#DCE2EC] max-w-xl leading-relaxed">
                 Experienced tradespeople delivering thorough plaster prep,
-                exterior restoration, and clean interior finishes across
-                Australia.
+                exterior restoration, and clean interior finishes throughout
+                Melbourne.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-4">

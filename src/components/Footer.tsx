@@ -14,7 +14,7 @@ export default function Footer() {
             </p>
             <p className="text-sm opacity-80 mt-2.5 max-w-sm leading-relaxed">
               {BUSINESS_INFO.tagline}. Providing clean surface preparation,
-              durable coatings, and free quotes across Australia.
+              durable coatings, and free quotes throughout Melbourne.
             </p>
             <Link
               href="/contact"
@@ -139,7 +139,7 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {BUSINESS_INFO.legalName}
           </p>
-          <p>Australia · {BUSINESS_INFO.tagline}</p>
+          <p>Melbourne · {BUSINESS_INFO.tagline}</p>
         </div>
       </div>
     </footer>

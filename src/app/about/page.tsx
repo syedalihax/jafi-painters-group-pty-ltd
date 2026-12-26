@@ -26,7 +26,7 @@ export default function AboutPage() {
             </h1>
             <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl leading-relaxed">
               {BUSINESS_INFO.tagline}. Dedicated to clean surface preparation,
-              reliable scheduling, and durable finishes across residential and
+              reliable scheduling, and durable finishes for Melbourne homes and
               commercial properties.
             </p>
           </div>

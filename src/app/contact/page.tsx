@@ -137,7 +137,7 @@ function ContactPageContent() {
               {BUSINESS_INFO.phones[0].display}
             </span>
             , or configure your project scope below to prepare a quote request
-            for {BUSINESS_INFO.legalName}.
+            for {BUSINESS_INFO.legalName} in Melbourne.
           </p>
         </div>
       </section>

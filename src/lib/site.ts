@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 
 export const SITE_NAME = 'Jafi Painters Group PTY LTD';
 export const SITE_DESCRIPTION =
-  'Interior and exterior painting for domestic and commercial properties. Explore services and illustrative project examples, or request a free quote.';
+  'Melbourne house painters for interior, exterior and commercial painting. Request a free quote from Jafi Painters Group.';
 export const SITE_URL = new URL(
   process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
     'https://jafi-painters-group-pty-ltd.vercel.app'

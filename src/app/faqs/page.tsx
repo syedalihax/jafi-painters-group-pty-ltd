@@ -19,7 +19,7 @@ export default function FaqsPage() {
             </h1>
             <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl">
               Click any question below to read how {BUSINESS_INFO.legalName}{' '}
-              manages residential and commercial painting projects.
+              manages residential and commercial painting projects in Melbourne.
             </p>
           </div>
         </section>
