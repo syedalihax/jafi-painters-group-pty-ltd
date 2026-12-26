@@ -26,6 +26,15 @@ function getDedicatedServiceHref(serviceId: string): string | null {
   return null;
 }
 
+const SWATCH_PREVIEW_IMAGES: Record<string, string> = {
+  'surfmist-plaster': '/images/projects/project-01/after.jpg',
+  'limestone-neutral': '/images/projects/project-05/after.jpg',
+  'eucalyptus-ash': '/images/projects/project-03/after.jpg',
+  'harbour-slate': '/images/projects/project-04/after.jpg',
+  'studio-ochre': '/images/projects/project-02/after.jpg',
+  'heritage-crimson': '/images/projects/project-06/after.jpg',
+};
+
 function ServicesPageContent() {
   const searchParams = useSearchParams();
   const tabParam = searchParams.get('tab');
@@ -208,41 +217,15 @@ function ServicesPageContent() {
                 </span>
               </div>
 
-              <div className="w-full aspect-[16/10] rounded-lg overflow-hidden border border-white/15 bg-black/25">
-                <svg
-                  viewBox="0 0 640 400"
-                  role="img"
-                  aria-label={`Room preview in ${selectedSwatch.name}`}
-                  className="w-full h-full block"
-                >
-                  <rect x="0" y="0" width="640" height="58" fill={selectedSwatch.trimHex} />
-                  <rect
-                    x="0"
-                    y="58"
-                    width="440"
-                    height="276"
-                    fill={selectedSwatch.hex}
-                    style={{transition: 'fill 180ms cubic-bezier(0.16, 1, 0.3, 1)'}}
-                  />
-                  <polygon
-                    points="440,58 640,36 640,350 440,334"
-                    fill={selectedSwatch.accentHex}
-                    style={{transition: 'fill 180ms cubic-bezier(0.16, 1, 0.3, 1)'}}
-                  />
-                  <rect x="76" y="106" width="144" height="168" fill="#DCE4EC" stroke={selectedSwatch.trimHex} strokeWidth="10" />
-                  <line x1="148" y1="106" x2="148" y2="274" stroke={selectedSwatch.trimHex} strokeWidth="5" />
-                  <rect x="284" y="114" width="102" height="220" fill={selectedSwatch.trimHex} />
-                  <rect
-                    x="295"
-                    y="125"
-                    width="80"
-                    height="209"
-                    fill={selectedSwatch.id === 'studio-ochre' ? '#1E1E1C' : selectedSwatch.accentHex}
-                  />
-                  <rect x="0" y="316" width="440" height="18" fill={selectedSwatch.trimHex} />
-                  <rect x="0" y="334" width="440" height="66" fill="#C9B9A3" />
-                  <polygon points="440,334 640,350 640,400 440,400" fill="#B5A48D" />
-                </svg>
+              <div className="relative w-full aspect-[16/10] rounded-lg overflow-hidden border border-white/15 bg-black/25">
+                <Image
+                  key={selectedSwatch.id}
+                  src={SWATCH_PREVIEW_IMAGES[selectedSwatch.id]}
+                  alt={`${selectedSwatch.name} painting preview`}
+                  fill
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  className="object-cover"
+                />
               </div>
 
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
