@@ -259,31 +259,37 @@ export default function ServicePage({data}: ServicePageProps) {
             {relatedProjects.length > 0 ? (
               <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5">
                 {relatedProjects.map((project) => (
-                  <article
+                  <Link
                     key={project.id}
-                    className="bg-white border border-[#141820]/12 rounded-xl overflow-hidden"
+                    href={`/projects/${project.slug}`}
+                    className="group block"
                   >
-                    <div className="relative aspect-[16/10] bg-[#E4E7EC]">
-                      <Image
-                        src={project.afterImage}
-                        alt={project.afterAlt}
-                        fill
-                        sizes="(min-width: 768px) 33vw, 100vw"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="p-5">
-                      <p className="text-xs font-semibold text-[#1B3B6F]">
-                        {project.category} · {project.location}
-                      </p>
-                      <h3 className="font-display text-lg font-semibold text-[#141820] mt-2">
-                        {project.title}
-                      </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-[#141820]/75">
-                        {project.summary}
-                      </p>
-                    </div>
-                  </article>
+                    <article className="h-full bg-white border border-[#141820]/12 rounded-xl overflow-hidden group-hover:border-[#1B3B6F] transition-colors">
+                      <div className="relative aspect-[16/10] bg-[#E4E7EC]">
+                        <Image
+                          src={project.afterImage}
+                          alt={project.afterAlt}
+                          fill
+                          sizes="(min-width: 768px) 33vw, 100vw"
+                          className="object-cover"
+                        />
+                      </div>
+                      <div className="p-5">
+                        <p className="text-xs font-semibold text-[#1B3B6F]">
+                          {project.category} · {project.location}
+                        </p>
+                        <h3 className="font-display text-lg font-semibold text-[#141820] mt-2 group-hover:text-[#1B3B6F]">
+                          {project.title}
+                        </h3>
+                        <p className="mt-2 text-sm leading-relaxed text-[#141820]/75">
+                          {project.summary}
+                        </p>
+                        <p className="mt-4 text-sm font-semibold text-[#1B3B6F]">
+                          View project details →
+                        </p>
+                      </div>
+                    </article>
+                  </Link>
                 ))}
               </div>
             ) : (

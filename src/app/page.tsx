@@ -6,14 +6,12 @@ import Image from 'next/image';
 import {ArrowRight, Check} from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import ProjectModal from '../components/ProjectModal';
 import {
   ARCHITECTURAL_SWATCHES,
   ArchitecturalSwatch,
   BUSINESS_INFO,
   PROCESS_STEPS,
   PROJECTS,
-  ProjectItem,
   SERVICES,
 } from '../data/businessInfo';
 
@@ -35,7 +33,6 @@ export default function HomePage() {
     ARCHITECTURAL_SWATCHES[1]
   );
   const [activeStageIndex, setActiveStageIndex] = useState(0);
-  const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
 
   const activeStage = PROCESS_STEPS[activeStageIndex];
 
@@ -330,10 +327,9 @@ export default function HomePage() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {PROJECTS.slice(0, 2).map((project) => (
-                  <button
+                  <Link
                     key={project.id}
-                    type="button"
-                    onClick={() => setActiveProject(project)}
+                    href={`/projects/${project.slug}`}
                     className="group text-left bg-white border border-[#141820]/12 rounded-xl overflow-hidden hover:border-[#1B3B6F] transition-colors cursor-pointer"
                   >
                     <div className="relative w-full aspect-[16/9] overflow-hidden bg-[#D5DBE3]">
@@ -356,7 +352,7 @@ export default function HomePage() {
                       </div>
                       <ArrowRight className="w-5 h-5 text-[#141820] shrink-0" />
                     </div>
-                  </button>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -366,11 +362,6 @@ export default function HomePage() {
       </main>
 
       <Footer />
-
-      <ProjectModal
-        project={activeProject}
-        onClose={() => setActiveProject(null)}
-      />
     </div>
   );
 }

@@ -27,7 +27,8 @@ Set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS origin when using a custom dom
 
 - `/` - Home
 - `/services` - Painting services
-- `/projects` - Illustrative portfolio and before/after comparisons
+- `/projects` - Project portfolio and before/after comparisons
+- `/projects/[slug]` - One statically generated detail page for each project record
 - `/about` - Company and work process
 - `/faqs` - Frequently asked questions
 - `/contact` - Quote request
@@ -41,8 +42,8 @@ Website images are served from `public/images` and grouped by purpose:
 - `hero/` - Homepage hero
 - `company/` - Company and craft imagery
 - `services/` - Service cards
-- `projects/project-XX/` - Each portfolio project's `before.jpg` and `after.jpg` pair
+- `projects/<project-slug>/` - Each project's named before/after image pair
 
-The project gallery content is sourced from `src/data/projectPortfolio.json`; each project's before/after photos live in its matching `public/images/projects/project-XX/` folder. These are illustrative samples with AI-generated images, not verified client jobs.
+The project gallery content and route slugs are sourced from `src/data/projectPortfolio.json`. Verify project claims and image usage rights with the business owner before publishing portfolio changes.
 
 AI Studio design references are kept under `src/assets/references/aistudio`.

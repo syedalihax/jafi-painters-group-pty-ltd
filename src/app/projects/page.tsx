@@ -2,10 +2,10 @@
 
 import {useState} from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import {ArrowRight} from 'lucide-react';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import {PROJECTS, ProjectItem} from '../../data/businessInfo';
 
 type ProjectFilter = 'All' | 'Interior' | 'Exterior' | 'Commercial';
@@ -107,7 +107,23 @@ export default function ProjectsPage() {
                   key={project.id}
                   className="bg-white border border-[#141820]/12 rounded-xl overflow-hidden"
                 >
-                  <BeforeAfterSlider project={project} />
+                  <Link
+                    href={`/projects/${project.slug}`}
+                    aria-label={`View details for ${project.title}`}
+                    className="group relative block aspect-[16/10] overflow-hidden bg-[#E4E7EC]"
+                  >
+                    <Image
+                      src={project.afterImage}
+                      alt={project.afterAlt}
+                      fill
+                      sizes="(min-width: 1280px) 50vw, 100vw"
+                      className="object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+                    />
+                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-md bg-[#141820]/85 px-3 py-2 text-xs font-semibold text-white">
+                      View project
+                      <ArrowRight className="w-4 h-4" />
+                    </span>
+                  </Link>
 
                   <div className="p-5 sm:p-6">
                     <div className="flex flex-wrap items-center justify-between gap-2">
@@ -120,7 +136,12 @@ export default function ProjectsPage() {
                     </div>
 
                     <h3 className="font-display text-xl font-semibold text-[#141820] mt-2">
-                      {project.title}
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="hover:text-[#1B3B6F] hover:underline underline-offset-4"
+                      >
+                        {project.title}
+                      </Link>
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-[#141820]/75">
                       {project.summary}
@@ -145,7 +166,14 @@ export default function ProjectsPage() {
                       </div>
                     </div>
 
-                    <div className="mt-5 pt-4 border-t border-[#141820]/10">
+                    <div className="mt-5 pt-4 border-t border-[#141820]/10 flex flex-wrap gap-x-6 gap-y-3">
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="inline-flex items-center gap-2 text-sm font-semibold text-[#1B3B6F] hover:text-[#141820] transition-colors"
+                      >
+                        View project details
+                        <ArrowRight className="w-4 h-4" />
+                      </Link>
                       <Link
                         href={getQuoteHref(project)}
                         className="inline-flex items-center gap-2 text-sm font-semibold text-[#1B3B6F] hover:text-[#141820] transition-colors"

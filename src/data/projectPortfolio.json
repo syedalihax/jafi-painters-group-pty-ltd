@@ -3,6 +3,7 @@
   "projects": [
     {
       "id": "project-01",
+      "slug": "open-plan-living-kitchen-modern-refresh",
       "category": "Interior",
       "duration": "6 working days",
       "location": "Brighton, VIC 3186",
@@ -15,6 +16,7 @@
     },
     {
       "id": "project-02",
+      "slug": "classic-weatherboard-home-exterior-restoration",
       "category": "Exterior",
       "duration": "10 working days",
       "location": "South Yarra, VIC 3141",
@@ -27,6 +29,7 @@
     },
     {
       "id": "project-03",
+      "slug": "period-bedroom-interior-restoration",
       "category": "Interior",
       "duration": "7 working days",
       "location": "Hawthorn, VIC 3122",
@@ -39,6 +42,7 @@
     },
     {
       "id": "project-04",
+      "slug": "modern-exterior-facade-roof-transformation",
       "category": "Exterior",
       "duration": "9 working days",
       "location": "Eumemmerring, VIC 3177",
@@ -51,6 +55,7 @@
     },
     {
       "id": "project-05",
+      "slug": "modern-kitchen-adjoining-living-interior-refresh",
       "category": "Interior",
       "duration": "7 working days",
       "location": "Dandenong, VIC 3175",
@@ -63,6 +68,7 @@
     },
     {
       "id": "project-06",
+      "slug": "double-storey-render-weatherboard-exterior-restoration",
       "category": "Exterior",
       "duration": "12 working days",
       "location": "Hallam, VIC 3803",
@@ -75,6 +81,7 @@
     },
     {
       "id": "epoxy-flooring-project",
+      "slug": "metallic-epoxy-flooring-transformation",
       "category": "Interior",
       "duration": "2 working days",
       "location": "Doveton, VIC 3177",
@@ -86,6 +93,7 @@
     },
     {
       "id": "epoxy-flake-flooring-project",
+      "slug": "residential-garage-epoxy-flake-flooring-transformation",
       "category": "Interior",
       "duration": "3 working days",
       "location": "Doveton, VIC 3177",
@@ -97,6 +105,7 @@
     },
     {
       "id": "barber-salon-renovation-project",
+      "slug": "boutique-hair-salon-commercial-interior-refresh",
       "category": "Commercial",
       "duration": "4 working days",
       "location": "Doveton, VIC 3177",

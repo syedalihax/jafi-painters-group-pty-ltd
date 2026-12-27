@@ -109,6 +109,7 @@ Confirm every changed page works across common mobile, tablet, and desktop width
 - `/services/exterior-painting`
 - `/services/commercial-painting`
 - `/projects`
+- One `/projects/[slug]` detail page per project; test all nine generated URLs and their entry links.
 - `/about`
 - `/contact`
 - `/faqs`

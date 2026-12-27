@@ -23,6 +23,7 @@ export interface ServiceItem {
 
 export interface ProjectItem {
   id: string;
+  slug: string;
   title: string;
   category: 'Interior' | 'Exterior' | 'Commercial';
   location: string;
@@ -264,6 +265,7 @@ export const PROJECTS: ProjectItem[] = projectPortfolio.projects.map(
     // TODO(client): Confirm which projects are real, then provide verified suburb, date, scope, consent and source photos.
     return {
       id: project.id,
+      slug: project.slug,
       title: project.title,
       category,
       location: project.location,
