@@ -37,6 +37,21 @@ const nextConfig = {
         destination: '/services/commercial-painting',
         permanent: true,
       },
+      {
+        source: '/services/epoxy-flooring',
+        destination: '/services/epoxy-flooring-melbourne',
+        permanent: true,
+      },
+      {
+        source: '/services/renovation-painting',
+        destination: '/services/renovation-painting-melbourne',
+        permanent: true,
+      },
+      {
+        source: '/services/epoxy-flake-flooring',
+        destination: '/services/epoxy-flooring-melbourne',
+        permanent: true,
+      },
     ];
   },
 };
