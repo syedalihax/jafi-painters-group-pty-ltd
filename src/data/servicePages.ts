@@ -9,6 +9,12 @@ export interface ServicePageData {
   description: string;
   eyebrow: string;
   intro: string;
+  heroImage?: string;
+  heroImageAlt?: string;
+  relatedServiceLink?: {
+    href: string;
+    label: string;
+  };
   includedTitle: string;
   included: string[];
   surfacesTitle: string;
@@ -254,6 +260,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'House Painters · Melbourne',
     intro:
       'Jafi Painters Group provides careful house painting across Melbourne, with preparation, coating selection and daily work planning matched to the property and its surfaces.',
+    heroImage: '/images/services/house-painters/hero.jpeg',
+    heroImageAlt:
+      'Painters applying a fresh exterior finish to a Melbourne family home',
     includedTitle: 'What a Melbourne house painting service can include',
     included: [
       'Interior walls, ceilings, doors, frames and trim',
@@ -316,6 +325,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'Residential Painting · Melbourne',
     intro:
       'Residential painting should fit the way a household uses its property. Jafi Painters Group plans protection, preparation and coating work around occupied homes, renovations and practical access requirements.',
+    heroImage: '/images/services/residential-painting/hero.jpeg',
+    heroImageAlt:
+      'Painters refreshing the interior walls of an occupied home',
     includedTitle: 'What residential painting can include',
     included: [
       'Whole-home or room-by-room interior repainting',
@@ -378,6 +390,13 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'Epoxy Flooring · Melbourne',
     intro:
       'Epoxy flooring depends on correct substrate preparation and a system matched to traffic, moisture and intended use. Jafi Painters Group can assess the floor and recommend a suitable coating scope.',
+    heroImage: '/images/services/epoxy-flooring/hero.jpeg',
+    heroImageAlt:
+      'Painters preparing a commercial concrete floor for an epoxy coating',
+    relatedServiceLink: {
+      href: '/services/epoxy-flake-flooring-melbourne',
+      label: 'Looking for a decorative flake finish?',
+    },
     includedTitle: 'What an epoxy flooring service can include',
     included: [
       'Floor condition and moisture assessment before coating',
@@ -432,6 +451,75 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
     ],
   },
+  'epoxy-flake-flooring-melbourne': {
+    slug: 'epoxy-flake-flooring-melbourne',
+    route: '/services/epoxy-flake-flooring-melbourne',
+    quoteScope: 'Interior & Exterior',
+    title: 'Epoxy Flake Flooring Melbourne | Jafi Painters',
+    h1: 'Epoxy Flake Flooring in Melbourne',
+    description:
+      'Epoxy flake flooring in Melbourne for garages, workshops and selected concrete floors. Ask about preparation and a free quote.',
+    eyebrow: 'Epoxy Flake Flooring · Melbourne',
+    intro:
+      'Epoxy flake flooring combines prepared concrete with a decorative flake finish and protective coating. The floor condition, intended use and suitable system are assessed before work begins.',
+    heroImage: '/images/services/epoxy-flake-flooring/hero.jpeg',
+    heroImageAlt:
+      'Painter applying a decorative epoxy flake finish to a residential garage floor',
+    relatedServiceLink: {
+      href: '/services/epoxy-flooring-melbourne',
+      label: 'Explore standard epoxy flooring',
+    },
+    includedTitle: 'What an epoxy flake flooring service can include',
+    included: [
+      'Floor condition and moisture assessment before coating',
+      'Concrete grinding, cleaning and repair where required',
+      'Decorative flake application with a suitable protective finish',
+      'Garage, workshop and selected commercial floor applications',
+    ],
+    surfacesTitle: 'Common epoxy flake flooring applications',
+    surfaces: [
+      'Residential garages and storage areas',
+      'Workshops and utility rooms',
+      'Selected commercial concrete floors',
+      'Concrete floors suited to a decorative flake finish',
+    ],
+    preparationTitle: 'How epoxy flake preparation is handled',
+    preparation: [
+      'Inspect the concrete for cracks, contamination and moisture risk',
+      'Grind and clean the floor to prepare a sound coating surface',
+      'Repair defects and remove dust or loose material',
+      'Apply the agreed flake and protective coating system',
+    ],
+    quoteSteps: [
+      'Describe the floor area, existing coating and intended use',
+      'Arrange an on-site assessment of condition and access',
+      'Confirm the preparation, flake finish and written quote',
+    ],
+    relatedProjectIds: ['epoxy-flake-flooring-project'],
+    faqs: [
+      {
+        id: 'epoxy-flake-assessment',
+        category: 'Preparation',
+        question: 'What needs to be checked before epoxy flake flooring?',
+        answer:
+          'The concrete should be assessed for moisture, cracks, contamination, old coatings and intended use. The assessment helps confirm whether the floor is suitable and what preparation is needed.',
+      },
+      {
+        id: 'epoxy-flake-garage',
+        category: 'Preparation',
+        question: 'Can epoxy flake flooring be used in a garage?',
+        answer:
+          'It can be considered for suitable garage floors. The concrete condition, access and intended traffic should be assessed before selecting a coating system.',
+      },
+      {
+        id: 'epoxy-flake-maintenance',
+        category: 'Preparation',
+        question: 'How is an epoxy flake floor maintained?',
+        answer:
+          'Maintenance depends on the selected system and use. Follow the coating supplier’s care guidance and confirm cleaning requirements when the system is quoted.',
+      },
+    ],
+  },
   'renovation-painting-melbourne': {
     slug: 'renovation-painting-melbourne',
     route: '/services/renovation-painting-melbourne',
@@ -443,6 +531,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'Renovation Painting · Melbourne',
     intro:
       'Renovation painting brings fresh finishes to completed building work. Jafi Painters Group coordinates surface readiness, protection and coating sequence so paint is applied after the relevant trades have finished.',
+    heroImage: '/images/services/renovation-painting/hero.jpeg',
+    heroImageAlt:
+      'Painters applying finishes to walls during a commercial interior renovation',
     includedTitle: 'What renovation painting can include',
     included: [
       'New and repaired plasterboard surfaces',

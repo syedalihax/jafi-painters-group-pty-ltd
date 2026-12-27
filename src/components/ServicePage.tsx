@@ -56,25 +56,56 @@ export default function ServicePage({data}: ServicePageProps) {
 
       <main className="flex-1">
         <section className="bg-[#1B3B6F] text-white py-12 lg:py-16 border-b border-white/10">
-          <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5">
-            <p className="text-xs font-semibold text-[#E69F00] mb-2">
-              {data.eyebrow}
-            </p>
-            <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-white text-balance max-w-3xl">
-              {data.h1}
-            </h1>
-            <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl leading-relaxed">
-              {data.intro}
-            </p>
-            <Link
-              href={`/contact?scope=${encodeURIComponent(quoteScope)}&note=${encodeURIComponent(
-                `Service requested: ${data.h1}`
-              )}`}
-              className="mt-7 inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold bg-[#E69F00] text-[#141820] rounded-lg hover:bg-[#CF8F00] transition-colors"
-            >
-              Request a Free Quote
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+          <div
+            className={`max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5 ${
+              data.heroImage
+                ? 'grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center'
+                : ''
+            }`}
+          >
+            <div className={data.heroImage ? 'lg:col-span-6' : ''}>
+              <p className="text-xs font-semibold text-[#E69F00] mb-2">
+                {data.eyebrow}
+              </p>
+              <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-white text-balance max-w-3xl">
+                {data.h1}
+              </h1>
+              <p className="mt-4 text-base text-[#D4DFEF] max-w-2xl leading-relaxed">
+                {data.intro}
+              </p>
+              <div className="mt-7 flex flex-wrap items-center gap-4">
+                <Link
+                  href={`/contact?scope=${encodeURIComponent(quoteScope)}&note=${encodeURIComponent(
+                    `Service requested: ${data.h1}`
+                  )}`}
+                  className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold bg-[#E69F00] text-[#141820] rounded-lg hover:bg-[#CF8F00] transition-colors"
+                >
+                  Request a Free Quote
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                {data.relatedServiceLink && (
+                  <Link
+                    href={data.relatedServiceLink.href}
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-white underline decoration-white/50 underline-offset-4 hover:decoration-white"
+                  >
+                    {data.relatedServiceLink.label}
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                )}
+              </div>
+            </div>
+            {data.heroImage && (
+              <div className="relative lg:col-span-6 aspect-[16/10] overflow-hidden rounded-xl border border-white/15 bg-black/10">
+                <Image
+                  src={data.heroImage}
+                  alt={data.heroImageAlt ?? `${data.h1} service`}
+                  fill
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  loading="eager"
+                  className="object-cover"
+                />
+              </div>
+            )}
           </div>
         </section>
 

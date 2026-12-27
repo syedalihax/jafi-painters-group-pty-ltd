@@ -37,6 +37,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      path: '/services/epoxy-flake-flooring-melbourne',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       path: '/services/renovation-painting-melbourne',
       changeFrequency: 'monthly',
       priority: 0.8,

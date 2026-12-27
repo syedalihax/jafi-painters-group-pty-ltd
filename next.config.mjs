@@ -49,7 +49,7 @@ const nextConfig = {
       },
       {
         source: '/services/epoxy-flake-flooring',
-        destination: '/services/epoxy-flooring-melbourne',
+        destination: '/services/epoxy-flake-flooring-melbourne',
         permanent: true,
       },
     ];
