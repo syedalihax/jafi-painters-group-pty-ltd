@@ -137,8 +137,8 @@ The project before/after image set is:
 - `public/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-after.jpg`
 - `public/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-before.jpg`
 - `public/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-after.jpg`
-- `public/images/projects/project-06/before.jpg`
-- `public/images/projects/project-06/after.jpg`
+- `public/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-before.jpg`
+- `public/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-after.jpg`
 
 ### Image Requirements
 

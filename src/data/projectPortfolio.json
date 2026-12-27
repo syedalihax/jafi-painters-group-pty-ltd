@@ -64,14 +64,14 @@
     {
       "id": "project-06",
       "category": "Exterior",
-      "duration": "8 days",
-      "location": "Melbourne",
-      "title": "Double-Storey Exterior Repaint",
-      "description": "A full double-storey facade, gutters, fascia and trim repaint in a contemporary light-grey and off-white palette.",
-      "surfacesCompleted": "Exterior walls, eaves, fascia, gutters and window trims",
-      "coatingSystem": "Exterior primer and two-coat acrylic finish system",
-      "turnaround": "8 days",
-      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne double-storey exterior repaint. Show light-grey walls, off-white trim, clean fascia and eaves, neat gutters, a modern garage, tidy driveway and restrained garden beds. Bright natural daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
+      "duration": "12 working days",
+      "location": "Hallam, VIC 3803",
+      "title": "Double-Storey Render & Weatherboard Exterior Restoration",
+      "description": "This project restored a heavily weathered double-storey home in Hallam and renewed its modern street appeal. The lower-storey render and entry portico had severe peeling, flaking and water damage, the upper weatherboard cladding was faded and worn, and the black garage door was scuffed and scratched. The team pressure-washed, scraped loose paint, patched render, sanded and primed before finishing the upper cladding in soft light greige, the lower render in warm stone beige, the exterior details in crisp white and the garage door in sleek charcoal black.",
+      "surfacesCompleted": "Upper-storey weatherboard cladding; lower-storey render and entry portico; render patch repairs; window frames, fascia, gutters and downpipes; garage door refinishing",
+      "coatingSystem": "Upper-storey weatherboard cladding: soft light greige / warm off-white, exterior low-sheen; lower-storey render and entry portico: warm stone beige, exterior low-sheen; window frames, fascia, gutters and downpipes: crisp white, semi-gloss; garage door: sleek charcoal black, exterior satin",
+      "turnaround": "12 working days",
+      "imagePrompt": "Create a photorealistic 16:9 double-storey render and weatherboard exterior restoration in Hallam, Victoria. Show upper-storey weatherboard cladding in soft light greige or warm off-white low-sheen, lower render and entry portico in warm stone beige low-sheen, crisp-white semi-gloss window frames, fascia, gutters and downpipes, and a sleek charcoal-black satin garage door. Realistic Melbourne residential streetscape, no people, no text, no logos, no watermark."
     },
     {
       "id": "epoxy-flooring-project",

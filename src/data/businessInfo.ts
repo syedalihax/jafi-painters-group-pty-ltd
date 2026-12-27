@@ -225,6 +225,12 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage:
       '/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-after.jpg',
   },
+  'project-06': {
+    beforeImage:
+      '/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-before.jpg',
+    afterImage:
+      '/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-after.jpg',
+  },
   'epoxy-flooring-project': {
     beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',

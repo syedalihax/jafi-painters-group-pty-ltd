@@ -38,7 +38,8 @@ const SWATCH_PREVIEW_IMAGES: Record<string, string> = {
     '/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-after.jpg',
   'studio-ochre':
     '/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-after.jpg',
-  'heritage-crimson': '/images/projects/project-06/after.jpg',
+  'heritage-crimson':
+    '/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-after.jpg',
 };
 
 function ServicesPageContent() {
