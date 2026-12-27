@@ -40,14 +40,14 @@
     {
       "id": "project-04",
       "category": "Exterior",
-      "duration": "5 days",
-      "location": "Melbourne",
-      "title": "Rendered Exterior Repaint",
-      "description": "A rendered facade and exterior trim repaint with a warm off-white palette.",
-      "surfacesCompleted": "Rendered walls, garage door, fascia, eaves and exterior trims",
-      "coatingSystem": "Masonry sealer and two-coat exterior acrylic system",
-      "turnaround": "5 days",
-      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne rendered-home repaint. Show a clean warm-off-white facade, charcoal roof, neat garage door, crisp fascia and eaves, a tidy driveway and restrained landscaping. Soft daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
+      "duration": "9 working days",
+      "location": "Eumemmerring, VIC 3177",
+      "title": "Modern Exterior Facade & Roof Transformation",
+      "description": "This project modernised a dated single-storey brick home in Eumemmerring and refreshed its street appeal from roof to front fence. Before work began, the exterior had mismatched peach, teal and terracotta accents, peeling paint on the entry pillar, rusted patches on the faded-blue garage door, worn blue window frames and a weathered brown tiled roof. The team cleaned, scraped, sanded and primed the exterior before applying a soft cream finish to the walls, porch pillar and front brick fence, deep charcoal to the roof and exterior details, and a rich dark timber finish to the front door.",
+      "surfacesCompleted": "Exterior brick walls, entry pillar and front low brick wall; tiled roof; garage door, fascia, gutters, bay window hood and window frames; front entry door refinishing",
+      "coatingSystem": "Exterior walls, entry pillar and front low brick wall: soft warm cream / off-white, exterior low-sheen; tiled roof: charcoal grey protective roof membrane; garage door, fascia, gutters, bay window hood and window frames: deep charcoal grey, semi-gloss; front entry door: rich dark timber finish",
+      "turnaround": "9 working days",
+      "imagePrompt": "Create a photorealistic 16:9 exterior facade and roof transformation of a single-storey brick home in Eumemmerring, Victoria. Show soft warm cream/off-white low-sheen brick walls, entry pillar and front low brick fence; charcoal-grey tiled roof; deep-charcoal semi-gloss garage door, fascia, gutters, bay window hood and window frames; and a rich dark timber front entry door. Realistic Melbourne suburban streetscape, no people, no text, no logos, no watermark."
     },
     {
       "id": "project-05",

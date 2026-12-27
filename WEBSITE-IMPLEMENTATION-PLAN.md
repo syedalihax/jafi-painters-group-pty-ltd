@@ -133,8 +133,8 @@ The project before/after image set is:
 - `public/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-after.jpg`
 - `public/images/projects/period-bedroom-interior-restoration/period-bedroom-interior-before.jpg`
 - `public/images/projects/period-bedroom-interior-restoration/period-bedroom-interior-after.jpg`
-- `public/images/projects/project-04/before.jpg`
-- `public/images/projects/project-04/after.jpg`
+- `public/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-before.jpg`
+- `public/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-after.jpg`
 - `public/images/projects/project-05/before.jpg`
 - `public/images/projects/project-05/after.jpg`
 - `public/images/projects/project-06/before.jpg`

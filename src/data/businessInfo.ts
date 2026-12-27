@@ -213,6 +213,12 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage:
       '/images/projects/period-bedroom-interior-restoration/period-bedroom-interior-after.jpg',
   },
+  'project-04': {
+    beforeImage:
+      '/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-before.jpg',
+    afterImage:
+      '/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-after.jpg',
+  },
   'epoxy-flooring-project': {
     beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',
