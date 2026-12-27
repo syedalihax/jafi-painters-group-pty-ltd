@@ -109,6 +109,49 @@ export default function ServicePage({data}: ServicePageProps) {
           </div>
         </section>
 
+        {data.serviceGuide && (
+          <section className="bg-[#E4E7EC] text-[#141820] py-10 lg:py-14">
+            <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5">
+              <p className="text-xs font-semibold text-[#1B3B6F] mb-2">
+                Service Planning Guide
+              </p>
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#141820]">
+                Typical service details
+              </h2>
+              <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                <article className="bg-white border border-[#141820]/10 rounded-xl p-5">
+                  <h3 className="text-sm font-semibold text-[#1B3B6F]">
+                    Example Melbourne suburbs
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#141820]/80">
+                    {data.serviceGuide.exampleAreas}
+                  </p>
+                </article>
+                <article className="bg-white border border-[#141820]/10 rounded-xl p-5">
+                  <h3 className="text-sm font-semibold text-[#1B3B6F]">
+                    Typical duration
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#141820]/80">
+                    {data.serviceGuide.typicalDuration}
+                  </p>
+                </article>
+                <article className="bg-white border border-[#141820]/10 rounded-xl p-5">
+                  <h3 className="text-sm font-semibold text-[#1B3B6F]">
+                    Typical scope &amp; materials
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#141820]/80">
+                    {data.serviceGuide.scopeAndMaterials}
+                  </p>
+                </article>
+              </div>
+              <p className="mt-4 text-xs leading-relaxed text-[#141820]/65">
+                These are typical planning examples. Actual scope and timing
+                depend on the property, preparation and site assessment.
+              </p>
+            </div>
+          </section>
+        )}
+
         <section className="bg-[#F4F5F7] text-[#141820] py-14 lg:py-20">
           <div className="max-w-[1480px] mx-auto px-3 sm:px-4 lg:px-5 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <div className="lg:col-span-7">

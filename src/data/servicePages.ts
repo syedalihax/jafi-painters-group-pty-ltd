@@ -15,6 +15,11 @@ export interface ServicePageData {
     href: string;
     label: string;
   };
+  serviceGuide?: {
+    exampleAreas: string;
+    typicalDuration: string;
+    scopeAndMaterials: string;
+  };
   includedTitle: string;
   included: string[];
   surfacesTitle: string;
@@ -39,6 +44,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     heroImage: '/images/services/interior-ceiling-painting.jpg',
     heroImageAlt:
       'Jafi painter rolling fresh white paint onto an interior ceiling',
+    serviceGuide: {
+      exampleAreas: 'Brighton / Camberwell',
+      typicalDuration: '4-6 days',
+      scopeAndMaterials:
+        'High ceilings, heritage cornices and Dulux Wash&Wear low-VOC paint.',
+    },
     includedTitle: 'What an interior painting service can include',
     included: [
       'Floor, furniture and joinery protection before preparation begins',
@@ -116,6 +127,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     heroImage: '/images/services/exterior-painting-team.jpg',
     heroImageAlt:
       'Jafi painters preparing and painting the exterior of a house',
+    serviceGuide: {
+      exampleAreas: 'Hawthorn / Essendon',
+      typicalDuration: '1-2 weeks',
+      scopeAndMaterials:
+        'Weatherboard preparation and sanding with a three-coat Dulux Weathershield system.',
+    },
     includedTitle: 'What an exterior painting service can include',
     included: [
       'Pressure washing and mould treatment where required',
@@ -193,6 +210,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     heroImage: '/images/services/commercial-fitout.jpg',
     heroImageAlt:
       'Commercial office interior prepared for a painting fit-out',
+    serviceGuide: {
+      exampleAreas: 'Melbourne CBD / Docklands',
+      typicalDuration: '1-3 weeks',
+      scopeAndMaterials:
+        'High-reach scissor-lift work and low-odour commercial acrylic.',
+    },
     includedTitle: 'What a commercial painting service can include',
     included: [
       'Staged access planning for occupied workplaces and common areas',
@@ -402,6 +425,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     heroImage: '/images/services/epoxy-flooring/hero.jpeg',
     heroImageAlt:
       'Painters preparing a commercial concrete floor for an epoxy coating',
+    serviceGuide: {
+      exampleAreas: 'Fitzroy / Brunswick',
+      typicalDuration: '3-4 days',
+      scopeAndMaterials:
+        'Diamond grinding, metallic two-pack epoxy and UV-resistant topcoat.',
+    },
     relatedServiceLink: {
       href: '/services/epoxy-flake-flooring-melbourne',
       label: 'Looking for a decorative flake finish?',
@@ -474,6 +503,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     heroImage: '/images/services/epoxy-flake-flooring/hero.jpeg',
     heroImageAlt:
       'Painter applying a decorative epoxy flake finish to a residential garage floor',
+    serviceGuide: {
+      exampleAreas: 'Point Cook / Berwick',
+      typicalDuration: '2-3 days',
+      scopeAndMaterials:
+        'Double-garage concrete preparation, full-broadcast flake and polyaspartic seal.',
+    },
     relatedServiceLink: {
       href: '/services/epoxy-flooring-melbourne',
       label: 'Explore standard epoxy flooring',
@@ -543,6 +578,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     heroImage: '/images/services/renovation-painting/hero.jpeg',
     heroImageAlt:
       'Painters applying finishes to walls during a commercial interior renovation',
+    serviceGuide: {
+      exampleAreas: 'South Yarra / Richmond',
+      typicalDuration: '5-8 days',
+      scopeAndMaterials:
+        'Office partition skim-coating, plaster repair and matte finish.',
+    },
     includedTitle: 'What renovation painting can include',
     included: [
       'New and repaired plasterboard surfaces',
