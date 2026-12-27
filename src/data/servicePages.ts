@@ -36,6 +36,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'Interior Painting · Melbourne',
     intro:
       'A careful interior repaint starts with protecting the room, repairing the surface and choosing finishes that suit how the space is used. Jafi Painters Group plans each Melbourne interior project around access, room condition and the desired final finish.',
+    heroImage: '/images/services/interior-ceiling-painting.jpg',
+    heroImageAlt:
+      'Jafi painter rolling fresh white paint onto an interior ceiling',
     includedTitle: 'What an interior painting service can include',
     included: [
       'Floor, furniture and joinery protection before preparation begins',
@@ -110,6 +113,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'Exterior Painting · Melbourne',
     intro:
       'Melbourne exterior painting needs a coating plan that responds to the substrate, exposure and existing paint condition. Jafi Painters Group focuses on washing, repairs, priming and durable finish coats before any exterior work begins.',
+    heroImage: '/images/services/exterior-painting-team.jpg',
+    heroImageAlt:
+      'Jafi painters preparing and painting the exterior of a house',
     includedTitle: 'What an exterior painting service can include',
     included: [
       'Pressure washing and mould treatment where required',
@@ -184,6 +190,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     eyebrow: 'Commercial & Strata · Melbourne',
     intro:
       'Commercial painting needs clear access planning, staged work zones and durable coatings. Jafi Painters Group coordinates Melbourne commercial and strata projects around operating hours, tenants and the practical sequence of each area.',
+    heroImage: '/images/services/commercial-fitout.jpg',
+    heroImageAlt:
+      'Commercial office interior prepared for a painting fit-out',
     includedTitle: 'What a commercial painting service can include',
     included: [
       'Staged access planning for occupied workplaces and common areas',
