@@ -28,14 +28,14 @@
     {
       "id": "project-03",
       "category": "Interior",
-      "duration": "3 days",
-      "location": "Melbourne",
-      "title": "Bedroom & Hallway Colour Refresh",
-      "description": "A calm bedroom and hallway repaint using soft neutral wall colours and crisp white trim.",
-      "surfacesCompleted": "Bedroom walls, hallway walls, ceilings, doors and skirting boards",
-      "coatingSystem": "Washable low-sheen wall system with satin trim enamel",
-      "turnaround": "3 days",
-      "imagePrompt": "Create a photorealistic 16:9 interior image of a Melbourne bedroom and hallway repaint. Show soft neutral walls, a crisp-white ceiling, clean skirting boards and door trim, simple bedroom furniture and natural daylight. No people, no text, no logos, no watermark."
+      "duration": "7 working days",
+      "location": "Hawthorn, VIC 3122",
+      "title": "Period Bedroom Interior Restoration",
+      "description": "This project transformed a severely neglected period room in Hawthorn into a bright, welcoming space. The walls had mismatched purple, ochre and olive-green paint, peeling patches, water stains, torn wallpaper and leftover posters; the ornate cornices, tall timber sash window, wide skirting boards and panelled door were discoloured, scuffed and flaking. The team removed damaged wall coverings, repaired plaster, sanded timberwork and applied an undercoat before finishing the lower walls in warm neutral beige and the period details in crisp white.",
+      "surfacesCompleted": "Wallpaper and poster removal; plaster repairs; walls below the picture rail; ceiling, frieze and ornate cornices; picture rail, sash window frame, skirting boards, door and architraves; timber trim restoration",
+      "coatingSystem": "Walls below picture rail: warm soft beige / neutral cream, low-sheen; ceiling, frieze and ornate cornices: crisp white, flat ceiling finish; picture rail, sash window frame, skirting boards, door and architraves: crisp white, semi-gloss",
+      "turnaround": "7 working days",
+      "imagePrompt": "Create a photorealistic 16:9 period bedroom interior restoration in Hawthorn, Victoria. Show lower walls in warm soft beige or neutral cream low-sheen, crisp-white flat ceiling, frieze and ornate cornices, plus crisp-white semi-gloss picture rail, tall timber sash window frame, skirting boards, panelled door and architraves. Preserve the heritage room's natural light and classic character; no people, no text, no logos, no watermark."
     },
     {
       "id": "project-04",

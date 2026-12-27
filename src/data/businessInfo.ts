@@ -207,6 +207,12 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage:
       '/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-after.jpg',
   },
+  'project-03': {
+    beforeImage:
+      '/images/projects/period-bedroom-interior-restoration/period-bedroom-interior-before.jpg',
+    afterImage:
+      '/images/projects/period-bedroom-interior-restoration/period-bedroom-interior-after.jpg',
+  },
   'epoxy-flooring-project': {
     beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',
