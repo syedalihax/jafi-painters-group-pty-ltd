@@ -219,6 +219,12 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage:
       '/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-after.jpg',
   },
+  'project-05': {
+    beforeImage:
+      '/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-before.jpg',
+    afterImage:
+      '/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-after.jpg',
+  },
   'epoxy-flooring-project': {
     beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',

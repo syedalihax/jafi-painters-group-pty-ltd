@@ -135,8 +135,8 @@ The project before/after image set is:
 - `public/images/projects/period-bedroom-interior-restoration/period-bedroom-interior-after.jpg`
 - `public/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-before.jpg`
 - `public/images/projects/modern-exterior-facade-roof-transformation/modern-exterior-facade-roof-after.jpg`
-- `public/images/projects/project-05/before.jpg`
-- `public/images/projects/project-05/after.jpg`
+- `public/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-before.jpg`
+- `public/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-after.jpg`
 - `public/images/projects/project-06/before.jpg`
 - `public/images/projects/project-06/after.jpg`
 

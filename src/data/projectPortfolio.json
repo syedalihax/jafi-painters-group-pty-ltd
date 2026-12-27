@@ -52,14 +52,14 @@
     {
       "id": "project-05",
       "category": "Interior",
-      "duration": "3 days",
-      "location": "Melbourne",
-      "title": "Kitchen & Trim Repaint",
-      "description": "Kitchen walls, ceilings and interior trim repainted in a consistent warm-white finish.",
-      "surfacesCompleted": "Kitchen walls, ceilings, door frames, doors and timber trims",
-      "coatingSystem": "Low-sheen wall system with water-based satin trim enamel",
-      "turnaround": "3 days",
-      "imagePrompt": "Create a photorealistic 16:9 interior image of a Melbourne kitchen and trim repaint. Show warm-white walls and ceiling, clean door frames and skirting boards, simple contemporary cabinetry, pale stone benchtops and natural daylight. No people, no text, no logos, no watermark."
+      "duration": "7 working days",
+      "location": "Dandenong, VIC 3175",
+      "title": "Modern Kitchen & Adjoining Living Interior Refresh",
+      "description": "This project transformed a heavily worn, mismatched kitchen in Dandenong into a bright, cohesive modern space. Before work began, the room had clashing yellow, teal and red walls, severe water staining and peeling paint on the ceiling around the skylight, and heavily scuffed, chipped door architraves and cabinetry. The team repaired the ceiling, blocked stains, sanded and primed surfaces, then finished the kitchen and adjoining room walls in warm off-white, the ceiling and trims in crisp white, and the cabinetry in soft pale grey, complementing the natural timber accents and marble surfaces.",
+      "surfacesCompleted": "Kitchen and adjoining room walls; ceiling and cornices with ceiling repairs; kitchen cabinetry and island base refinishing; door architraves, window frame and skirting boards; inner door frame restoration",
+      "coatingSystem": "Kitchen and adjoining room walls: warm off-white / soft cream, low-sheen; ceiling and cornices: crisp white, flat ceiling finish; kitchen cabinetry and island base: soft pale grey, satin; door architraves, window frame and skirting boards: crisp white, semi-gloss; inner door frame: restored natural timber finish",
+      "turnaround": "7 working days",
+      "imagePrompt": "Create a photorealistic 16:9 modern kitchen and adjoining living interior refresh in Dandenong, Victoria. Show warm off-white or soft-cream low-sheen walls, a crisp-white flat ceiling and cornices, soft pale-grey satin cabinetry and island base, crisp-white semi-gloss architraves, window frame and skirting boards, and a restored natural timber inner door frame. Include natural timber accents, marble surfaces and a skylight; no people, no text, no logos, no watermark."
     },
     {
       "id": "project-06",
