@@ -232,8 +232,10 @@ const PROJECT_IMAGE_OVERRIDES: Record<
       '/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-after.jpg',
   },
   'epoxy-flooring-project': {
-    beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
-    afterImage: '/images/projects/epoxy-flooring/after.jpeg',
+    beforeImage:
+      '/images/projects/metallic-epoxy-flooring-transformation/metallic-epoxy-flooring-before.jpeg',
+    afterImage:
+      '/images/projects/metallic-epoxy-flooring-transformation/metallic-epoxy-flooring-after.jpeg',
   },
   'epoxy-flake-flooring-project': {
     beforeImage:
