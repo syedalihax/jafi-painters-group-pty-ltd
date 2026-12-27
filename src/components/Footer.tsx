@@ -17,12 +17,6 @@ export default function Footer() {
               {BUSINESS_INFO.tagline}. Providing clean surface preparation,
               durable coatings, and free quotes throughout Melbourne.
             </p>
-            <Link
-              href="/contact"
-              className="mt-5 inline-flex items-center justify-center px-4 py-2.5 text-xs font-semibold bg-[#E69F00] hover:bg-[#CF8F00] text-[#141820] rounded-lg transition-colors duration-150 whitespace-nowrap"
-            >
-              Request a Free Quote
-            </Link>
           </div>
 
           <div className="lg:col-span-3">
@@ -159,6 +153,17 @@ export default function Footer() {
             © {new Date().getFullYear()} {BUSINESS_INFO.legalName}
           </p>
           <p>Melbourne · {BUSINESS_INFO.tagline}</p>
+          <p>
+            Website made by{' '}
+            <a
+              href="https://www.syedalihax.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white hover:underline underline-offset-4"
+            >
+              syedalihax
+            </a>
+          </p>
         </div>
       </div>
     </footer>
