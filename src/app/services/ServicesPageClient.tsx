@@ -28,7 +28,8 @@ function getDedicatedServiceHref(serviceId: string): string | null {
 }
 
 const SWATCH_PREVIEW_IMAGES: Record<string, string> = {
-  'surfmist-plaster': '/images/projects/project-01/after.jpg',
+  'surfmist-plaster':
+    '/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-after.jpg',
   'limestone-neutral': '/images/projects/project-05/after.jpg',
   'eucalyptus-ash': '/images/projects/project-03/after.jpg',
   'harbour-slate': '/images/projects/project-04/after.jpg',

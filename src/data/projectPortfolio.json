@@ -4,14 +4,14 @@
     {
       "id": "project-01",
       "category": "Interior",
-      "duration": "4 days",
-      "location": "Melbourne",
-      "title": "Living & Dining Interior Refresh",
-      "description": "A bright interior repaint across living and dining surfaces with clean trim lines and a modern neutral palette.",
-      "surfacesCompleted": "Living-room walls, dining-room walls, ceilings, window frames and skirting boards",
-      "coatingSystem": "Two-coat low-sheen wall system with satin trim enamel",
-      "turnaround": "4 days",
-      "imagePrompt": "Create a photorealistic 16:9 architectural interior image of a Melbourne living and dining repaint. Show warm-white plaster walls, a freshly painted white ceiling, clean window frames and skirting boards, natural timber flooring, a neutral sofa and simple timber furniture. Bright natural daylight, realistic tidy styling, no people, no text, no logos, no watermark."
+      "duration": "6 working days",
+      "location": "Brighton, VIC 3186",
+      "title": "Open-Plan Living & Kitchen Modern Refresh",
+      "description": "This residential renovation transformed a dated, damaged open-plan living and kitchen area. Mustard-yellow walls had filler patches, scuffs and peeling paint; the ceiling had water stains and cracks; and the sliding door frames were worn and discoloured. Work included plaster repairs, sanding and priming before a crisp modern white finish was applied. The large corner sliding door frames were refinished in matte black to frame the garden view.",
+      "surfacesCompleted": "Walls, ceilings and cornices, skirting boards, window frames, door trims, corner sliding door frames, and plaster repairs",
+      "coatingSystem": "Walls: crisp modern white, low-sheen; ceiling and cornices: flat ceiling white; skirting, window frames and door trims: semi-gloss white; corner sliding door frames: matte black",
+      "turnaround": "6 working days",
+      "imagePrompt": "Create a photorealistic 16:9 open-plan living and kitchen interior painting refresh in Brighton, Victoria. Show crisp modern white low-sheen walls, a flat white ceiling and cornices, semi-gloss white skirting, window frames and door trims, matte-black corner sliding door frames, a garden view and timber flooring. Bright natural daylight, no people, no text, no logos, no watermark."
     },
     {
       "id": "project-02",

@@ -127,8 +127,8 @@ All referenced website images currently exist. No source image is missing.
 
 The project before/after image set is:
 
-- `public/images/projects/project-01/before.jpg`
-- `public/images/projects/project-01/after.jpg`
+- `public/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-before.jpg`
+- `public/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-after.jpg`
 - `public/images/projects/project-02/before.jpg`
 - `public/images/projects/project-02/after.jpg`
 - `public/images/projects/project-03/before.jpg`

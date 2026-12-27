@@ -195,6 +195,12 @@ const PROJECT_IMAGE_OVERRIDES: Record<
   string,
   {beforeImage: string; afterImage: string}
 > = {
+  'project-01': {
+    beforeImage:
+      '/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-before.jpg',
+    afterImage:
+      '/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-after.jpg',
+  },
   'epoxy-flooring-project': {
     beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',
