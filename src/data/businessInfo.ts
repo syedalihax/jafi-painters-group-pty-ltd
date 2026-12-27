@@ -236,8 +236,10 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',
   },
   'epoxy-flake-flooring-project': {
-    beforeImage: '/images/projects/epoxy-flake-flooring/before.jpeg',
-    afterImage: '/images/projects/epoxy-flake-flooring/after.jpeg',
+    beforeImage:
+      '/images/projects/residential-garage-epoxy-flake-flooring/residential-garage-epoxy-flake-before.jpeg',
+    afterImage:
+      '/images/projects/residential-garage-epoxy-flake-flooring/residential-garage-epoxy-flake-after.jpeg',
   },
   'barber-salon-renovation-project': {
     beforeImage:
