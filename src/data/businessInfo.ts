@@ -196,12 +196,16 @@ const PROJECT_IMAGE_OVERRIDES: Record<
   {beforeImage: string; afterImage: string}
 > = {
   'epoxy-flooring-project': {
-    beforeImage: '/images/projects/before epoxy flooring.jpeg',
-    afterImage: '/images/projects/after epoxy flooring.jpeg',
+    beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
+    afterImage: '/images/projects/epoxy-flooring/after.jpeg',
   },
   'epoxy-flake-flooring-project': {
-    beforeImage: '/images/projects/before epoxy flake flooring.jpeg',
-    afterImage: '/images/projects/after epoxy flake flooring.jpeg',
+    beforeImage: '/images/projects/epoxy-flake-flooring/before.jpeg',
+    afterImage: '/images/projects/epoxy-flake-flooring/after.jpeg',
+  },
+  'barber-salon-renovation-project': {
+    beforeImage: '/images/projects/barber-salon-renovation/before.jpeg',
+    afterImage: '/images/projects/barber-salon-renovation/after.jpeg',
   },
 };
 

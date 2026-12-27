@@ -469,7 +469,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'Arrange an on-site inspection for surface readiness',
       'Confirm preparation, coatings and the written quote',
     ],
-    relatedProjectIds: ['project-01', 'project-03', 'project-05'],
+    relatedProjectIds: [
+      'project-01',
+      'project-03',
+      'project-05',
+      'barber-salon-renovation-project',
+    ],
     faqs: [
       {
         id: 'renovation-stage',
