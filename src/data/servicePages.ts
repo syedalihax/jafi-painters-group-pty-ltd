@@ -113,6 +113,20 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         answer:
           'Timing depends on room count, drying conditions, preparation and coating layers. The schedule should be confirmed in the written quote after the on-site inspection.',
       },
+      {
+        id: 'interior-room-emptying',
+        category: 'Preparation',
+        question: 'Do I need to empty a room before painting?',
+        answer:
+          'Furniture, access and protection requirements are discussed before work begins. The quote should make clear which areas need to be cleared and how remaining items will be protected.',
+      },
+      {
+        id: 'interior-ceilings-trims',
+        category: 'Preparation',
+        question: 'Can ceilings, doors and skirting boards be painted too?',
+        answer:
+          'Yes. Ceilings, doors, frames and skirting boards can be included in the scope. Each surface is assessed and the preparation and finish are confirmed in the quote.',
+      },
     ],
   },
   'exterior-painting': {
@@ -196,6 +210,20 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         answer:
           'Duration depends on surface area, preparation, access and weather. A written schedule is provided after the inspection confirms the scope.',
       },
+      {
+        id: 'exterior-weatherboards-render',
+        category: 'Preparation',
+        question: 'Do you paint weatherboards and rendered walls?',
+        answer:
+          'Both can be included in an exterior painting project. The surface condition is inspected first so the suitable repairs, primer and coating system can be confirmed.',
+      },
+      {
+        id: 'exterior-peeling',
+        category: 'Preparation',
+        question: 'Can new paint go straight over peeling exterior paint?',
+        answer:
+          'Loose or peeling paint needs to be addressed during preparation rather than simply covered. The amount of scraping, repair and priming required depends on the surface condition.',
+      },
     ],
   },
   'commercial-painting': {
@@ -278,6 +306,20 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         question: 'What preparation is required in an occupied commercial property?',
         answer:
           'Preparation may include protection, repairs, cleaning, sanding and priming. The work plan should identify affected areas, access and daily close-down requirements.',
+      },
+      {
+        id: 'commercial-occupied-site',
+        category: 'Quotes & Pricing',
+        question: 'Can painting be planned while a business remains open?',
+        answer:
+          'Where practical, work can be planned by area or stage around operating hours and access. The site conditions, work zones and schedule need to be agreed before the project starts.',
+      },
+      {
+        id: 'commercial-high-access',
+        category: 'Quotes & Pricing',
+        question: 'How are high-reach painting areas included in a quote?',
+        answer:
+          'High areas are assessed with the site access and work requirements. Any required access equipment and the affected areas should be confirmed in the project scope and written quote.',
       },
     ],
   },
@@ -487,6 +529,20 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         answer:
           'Epoxy needs a clean, sound and properly profiled surface. Grinding, repairs and dust removal help the coating adhere and perform as intended.',
       },
+      {
+        id: 'epoxy-cracks',
+        category: 'Preparation',
+        question: 'Can epoxy flooring be applied over cracks or an old coating?',
+        answer:
+          'Cracks and existing coatings need to be assessed before work. Repairs or coating removal may be required, depending on the condition and suitability of the concrete.',
+      },
+      {
+        id: 'epoxy-return-to-use',
+        category: 'Preparation',
+        question: 'When can the floor be used after epoxy is applied?',
+        answer:
+          'Return-to-use timing depends on the selected coating system and site conditions. The expected cure time and when the floor can take foot or vehicle traffic should be confirmed before work begins.',
+      },
     ],
   },
   'epoxy-flake-flooring-melbourne': {
@@ -561,6 +617,20 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         question: 'How is an epoxy flake floor maintained?',
         answer:
           'Maintenance depends on the selected system and use. Follow the coating supplier’s care guidance and confirm cleaning requirements when the system is quoted.',
+      },
+      {
+        id: 'epoxy-flake-colours',
+        category: 'Preparation',
+        question: 'Can I choose the colour blend for the decorative flakes?',
+        answer:
+          'Available flake blends depend on the selected flooring system. Confirm the available options and chosen finish as part of the project scope before application.',
+      },
+      {
+        id: 'epoxy-flake-cracks',
+        category: 'Preparation',
+        question: 'Will a flake coating repair cracks in the concrete?',
+        answer:
+          'A decorative flake coating is not a substitute for concrete repairs. Cracks and other defects should be assessed, and any required repairs agreed before the coating is applied.',
       },
     ],
   },
@@ -637,6 +707,20 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         question: 'What information is needed for a renovation quote?',
         answer:
           'Provide the renovation stage, rooms or surfaces, completed trades and any repairs or colour requirements. An on-site inspection confirms readiness and scope.',
+      },
+      {
+        id: 'renovation-trade-sequence',
+        category: 'Preparation',
+        question: 'Can painting be staged around other renovation trades?',
+        answer:
+          'The painting sequence can be discussed around access and other trades. Each area should be ready for preparation and protected from follow-on work before its finish coats are applied.',
+      },
+      {
+        id: 'renovation-plaster',
+        category: 'Preparation',
+        question: 'Do new plaster surfaces need to dry before painting?',
+        answer:
+          'Yes. New plaster needs to be suitably dry and ready for preparation before priming and painting. Readiness is checked as part of confirming the work sequence.',
       },
     ],
   },
