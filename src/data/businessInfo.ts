@@ -240,8 +240,10 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage: '/images/projects/epoxy-flake-flooring/after.jpeg',
   },
   'barber-salon-renovation-project': {
-    beforeImage: '/images/projects/barber-salon-renovation/before.jpeg',
-    afterImage: '/images/projects/barber-salon-renovation/after.jpeg',
+    beforeImage:
+      '/images/projects/boutique-hair-salon-commercial-interior-refresh/boutique-hair-salon-before.jpeg',
+    afterImage:
+      '/images/projects/boutique-hair-salon-commercial-interior-refresh/boutique-hair-salon-after.jpeg',
   },
 };
 

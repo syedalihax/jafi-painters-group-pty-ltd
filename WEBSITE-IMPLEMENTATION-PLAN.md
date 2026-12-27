@@ -139,6 +139,8 @@ The project before/after image set is:
 - `public/images/projects/modern-kitchen-adjoining-living-interior-refresh/modern-kitchen-interior-after.jpg`
 - `public/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-before.jpg`
 - `public/images/projects/double-storey-render-weatherboard-exterior-restoration/double-storey-exterior-after.jpg`
+- `public/images/projects/boutique-hair-salon-commercial-interior-refresh/boutique-hair-salon-before.jpeg`
+- `public/images/projects/boutique-hair-salon-commercial-interior-refresh/boutique-hair-salon-after.jpeg`
 
 ### Image Requirements
 
