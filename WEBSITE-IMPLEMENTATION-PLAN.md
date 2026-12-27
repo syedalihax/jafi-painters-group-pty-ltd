@@ -129,8 +129,8 @@ The project before/after image set is:
 
 - `public/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-before.jpg`
 - `public/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-after.jpg`
-- `public/images/projects/project-02/before.jpg`
-- `public/images/projects/project-02/after.jpg`
+- `public/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-before.jpg`
+- `public/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-after.jpg`
 - `public/images/projects/project-03/before.jpg`
 - `public/images/projects/project-03/after.jpg`
 - `public/images/projects/project-04/before.jpg`

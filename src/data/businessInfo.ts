@@ -201,6 +201,12 @@ const PROJECT_IMAGE_OVERRIDES: Record<
     afterImage:
       '/images/projects/open-plan-living-kitchen-refresh/open-plan-living-kitchen-after.jpg',
   },
+  'project-02': {
+    beforeImage:
+      '/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-before.jpg',
+    afterImage:
+      '/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-after.jpg',
+  },
   'epoxy-flooring-project': {
     beforeImage: '/images/projects/epoxy-flooring/before.jpeg',
     afterImage: '/images/projects/epoxy-flooring/after.jpeg',

@@ -16,14 +16,14 @@
     {
       "id": "project-02",
       "category": "Exterior",
-      "duration": "6 days",
-      "location": "Melbourne",
-      "title": "Weatherboard Exterior Repaint",
-      "description": "A weatherboard facade, veranda and trim repaint with a clean exterior colour scheme.",
-      "surfacesCompleted": "Weatherboards, veranda posts, fascia, eaves and exterior window trims",
-      "coatingSystem": "Timber primer and two-coat exterior finish system",
-      "turnaround": "6 days",
-      "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne weatherboard house repaint. Show soft-grey weatherboards, crisp white veranda posts and trim, a neat roof, tidy garden beds and a simple front path. Clear daylight, realistic suburban architecture, no people, no text, no signage, no logos, no watermark."
+      "duration": "10 working days",
+      "location": "South Yarra, VIC 3141",
+      "title": "Classic Weatherboard Home Exterior Restoration",
+      "description": "This restoration returned a heavily weathered period-style weatherboard home to its former glory. The exterior cladding had mismatched yellow, pale blue and faded terracotta paint with severe peeling, flaking and exposed timber; the corrugated metal roof was rusted, and the timber window frames and verandah fretwork were deteriorated. The team scraped loose paint, sanded, primed bare timber and treated roof rust before applying a soft light-grey exterior finish, crisp white trims, a protective charcoal roof membrane and a rich stained and varnished timber entry door.",
+      "surfacesCompleted": "Weatherboard cladding and gable panels; window frames, verandah posts, balustrade and trims; corrugated metal roof and bullnose verandah; restored front entry door; timber restoration and roof rust treatment",
+      "coatingSystem": "Weatherboard cladding and gable panels: soft light grey, exterior low-sheen; window frames, verandah posts, balustrade and trims: crisp white, semi-gloss; corrugated metal roof and bullnose verandah: modern charcoal grey protective roof membrane; front entry door: rich dark timber stain and varnish",
+      "turnaround": "10 working days",
+      "imagePrompt": "Create a photorealistic 16:9 before-and-after exterior restoration of a period weatherboard home in South Yarra, Victoria. Show soft light-grey low-sheen cladding and gable panels, crisp-white semi-gloss window frames, verandah posts, balustrade and trims, a modern charcoal-grey corrugated metal roof and bullnose verandah, and a restored rich dark timber entry door. Preserve classic heritage-style street appeal, realistic Melbourne streetscape, no people, no text, no logos, no watermark."
     },
     {
       "id": "project-03",

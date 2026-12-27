@@ -33,7 +33,8 @@ const SWATCH_PREVIEW_IMAGES: Record<string, string> = {
   'limestone-neutral': '/images/projects/project-05/after.jpg',
   'eucalyptus-ash': '/images/projects/project-03/after.jpg',
   'harbour-slate': '/images/projects/project-04/after.jpg',
-  'studio-ochre': '/images/projects/project-02/after.jpg',
+  'studio-ochre':
+    '/images/projects/classic-weatherboard-exterior-restoration/classic-weatherboard-exterior-after.jpg',
   'heritage-crimson': '/images/projects/project-06/after.jpg',
 };
 
