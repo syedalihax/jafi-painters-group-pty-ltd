@@ -191,25 +191,43 @@ function getProjectCategory(category: string): ProjectItem['category'] {
   }
 }
 
+const PROJECT_IMAGE_OVERRIDES: Record<
+  string,
+  {beforeImage: string; afterImage: string}
+> = {
+  'epoxy-flooring-project': {
+    beforeImage: '/images/projects/before epoxy flooring.jpeg',
+    afterImage: '/images/projects/after epoxy flooring.jpeg',
+  },
+  'epoxy-flake-flooring-project': {
+    beforeImage: '/images/projects/before epoxy flake flooring.jpeg',
+    afterImage: '/images/projects/after epoxy flake flooring.jpeg',
+  },
+};
+
 export const PROJECTS: ProjectItem[] = projectPortfolio.projects.map(
   (project) => {
     const imagePath = `/images/projects/${project.id}`;
     const category = getProjectCategory(project.category);
-    const projectDescription = `${category} painting on ${project.surfacesCompleted}, ${project.duration} project`;
+    const projectDescription = `${category} project on ${project.surfacesCompleted}, ${project.duration}`;
+    const projectImages = PROJECT_IMAGE_OVERRIDES[project.id] ?? {
+      beforeImage: `${imagePath}/before.jpg`,
+      afterImage: `${imagePath}/after.jpg`,
+    };
 
     // TODO(client): Confirm which projects are real, then provide verified suburb, date, scope, consent and source photos.
     return {
       id: project.id,
       title: project.title,
       category,
-      location: 'Melbourne',
+      location: project.location,
       duration: project.duration,
       surfaces: project.surfacesCompleted,
       coatings: project.coatingSystem,
       summary: project.description,
-      beforeImage: `${imagePath}/before.jpg`,
+      beforeImage: projectImages.beforeImage,
       beforeAlt: `Before image for ${project.title}: ${projectDescription}`,
-      afterImage: `${imagePath}/after.jpg`,
+      afterImage: projectImages.afterImage,
       afterAlt: `After image for ${project.title}: ${projectDescription}`,
     };
   }

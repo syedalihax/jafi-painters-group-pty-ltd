@@ -8,9 +8,14 @@ import Footer from '../../components/Footer';
 import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import {PROJECTS, ProjectItem} from '../../data/businessInfo';
 
-type ProjectFilter = 'All' | 'Interior' | 'Exterior';
+type ProjectFilter = 'All' | 'Interior' | 'Exterior' | 'Commercial';
 
-const FILTERS: ProjectFilter[] = ['All', 'Interior', 'Exterior'];
+const FILTERS: ProjectFilter[] = [
+  'All',
+  'Interior',
+  'Exterior',
+  'Commercial',
+];
 
 function getQuoteHref(project: ProjectItem): string {
   const sector = project.category === 'Commercial' ? 'Commercial' : 'Domestic';
@@ -66,7 +71,7 @@ export default function ProjectsPage() {
                   Project Portfolio
                 </p>
                 <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#141820]">
-                  Browse all six transformations
+                  Browse all {PROJECTS.length} transformations
                 </h2>
               </div>
 

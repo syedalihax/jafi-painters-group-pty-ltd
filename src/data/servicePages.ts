@@ -404,7 +404,10 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'Arrange an on-site assessment of condition and access',
       'Confirm the preparation, system and written quote',
     ],
-    relatedProjectIds: [],
+    relatedProjectIds: [
+      'epoxy-flooring-project',
+      'epoxy-flake-flooring-project',
+    ],
     faqs: [
       {
         id: 'epoxy-assessment',

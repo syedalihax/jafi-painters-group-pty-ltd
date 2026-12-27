@@ -72,6 +72,28 @@
       "coatingSystem": "Exterior primer and two-coat acrylic finish system",
       "turnaround": "8 days",
       "imagePrompt": "Create a photorealistic 16:9 architectural exterior image of a Melbourne double-storey exterior repaint. Show light-grey walls, off-white trim, clean fascia and eaves, neat gutters, a modern garage, tidy driveway and restrained garden beds. Bright natural daylight, realistic suburban architecture, no people, no text, no logos, no watermark."
+    },
+    {
+      "id": "epoxy-flooring-project",
+      "category": "Commercial",
+      "duration": "Timing to confirm",
+      "location": "Location to confirm",
+      "title": "Epoxy Flooring Before & After",
+      "description": "A before-and-after epoxy flooring project showing concrete floor preparation and a finished epoxy coating.",
+      "surfacesCompleted": "Concrete floor preparation and epoxy coating",
+      "coatingSystem": "Epoxy coating system - details to confirm",
+      "turnaround": "Timing to confirm"
+    },
+    {
+      "id": "epoxy-flake-flooring-project",
+      "category": "Commercial",
+      "duration": "Timing to confirm",
+      "location": "Location to confirm",
+      "title": "Epoxy Flake Flooring Before & After",
+      "description": "A before-and-after epoxy flake flooring project showing a prepared concrete floor and a finished flake coating.",
+      "surfacesCompleted": "Concrete floor preparation and epoxy flake coating",
+      "coatingSystem": "Epoxy flake coating system - details to confirm",
+      "turnaround": "Timing to confirm"
     }
   ]
 }
