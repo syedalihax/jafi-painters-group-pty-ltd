@@ -1,6 +1,4 @@
 import type {Metadata} from 'next';
-import Navbar from '../../components/Navbar';
-import Footer from '../../components/Footer';
 import {createPageMetadata} from '../../lib/site';
 
 export const metadata: Metadata = createPageMetadata(
@@ -12,11 +10,5 @@ export const metadata: Metadata = createPageMetadata(
 export default function ServicesLayout({
   children,
 }: Readonly<{children: React.ReactNode}>) {
-  return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-1">{children}</main>
-      <Footer />
-    </div>
-  );
+  return children;
 }
